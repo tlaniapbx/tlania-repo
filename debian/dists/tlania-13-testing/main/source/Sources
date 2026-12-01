@@ -1,0 +1,647 @@
+Package: tlania-agenda
+Binary: tlania-agenda
+Version: 5.0.0.16
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-agenda
+Files:
+ 8641e515f79335c885d2c10a589e088f 755 tlania-agenda_5.0.0.16.dsc
+ e73abdbebeadd9b1f39c20142f4a3f3a 1921828 tlania-agenda_5.0.0.16.tar.xz
+Checksums-Sha1:
+ cc6f77b9ddd4d79a1d2e2bdd6e9e812f05d5ad0a 755 tlania-agenda_5.0.0.16.dsc
+ 74071f6585f847a6f7f6d7993b62617cbd0e0ff4 1921828 tlania-agenda_5.0.0.16.tar.xz
+Checksums-Sha256:
+ 2ba4c1c898fc077f59f0b4f573b4b0c5903feec25c1a55ef22db1f73c34f2f9c 755 tlania-agenda_5.0.0.16.dsc
+ 30a0d247fd897235f1bff66edf7e2c60a7cd9d81b8a0ff992d59600b3989bd80 1921828 tlania-agenda_5.0.0.16.tar.xz
+Checksums-Sha512:
+ 5cc8facdbe13a5181be10c70c9893bd33532f26d9afdbc64262a9e2d94b415c86878d79236b185af09b9194a551387dfed6123226cdf5c44a2cd253fc8730a18 755 tlania-agenda_5.0.0.16.dsc
+ b63e279b2a0fa3f883bccd55844d717baf334a9f282f2b7c0ab7e6ef3c0e7b17b9eda89252dbb886e3f23589b9691f3ca73a6241d2d6be05c94146a85c86e117 1921828 tlania-agenda_5.0.0.16.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-agenda
+Package-List:
+ tlania-agenda deb web optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-agenda
+Vcs-Git: https://github.com/tlaniapbx/tlania-agenda.git -b debian13
+
+Package: tlania-asterisk
+Binary: tlania-asterisk, tlania-asterisk-dev, tlania-asterisk-odbc, tlania-asterisk-dahdi, tlania-asterisk-sounds-core-en, tlania-asterisk-moh
+Version: 24.0.0-11
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13), dh-sequence-installsysusers, bzip2, dahdi-source, file, libcurl4-openssl-dev, libedit-dev, libjansson-dev, libncurses-dev, libpri-dev, libspandsp-dev, libspeexdsp-dev, libsqlite3-dev, libsrtp2-dev, libssl-dev, libtonezone-dev, libxml2-dev, libxslt1-dev, liburiparser-dev, patch, pkgconf, python3, unixodbc-dev, uuid-dev
+Architecture: amd64 all
+Standards-Version: 4.7.2
+Format: 3.0 (quilt)
+Directory: pool/main/t/tlania-asterisk
+Files:
+ 4ec8591af6728062310bef191a986c13 21072 tlania-asterisk_24.0.0-11.debian.tar.xz
+ 8efb279a1883b35dcbfe3482427856af 2647 tlania-asterisk_24.0.0-11.dsc
+ 8277e2c693fd056773b1c15e4d52077d 15359473 tlania-asterisk_24.0.0.orig-moh.tar.gz
+ baacc87418a95107657039269bc71538 8975382 tlania-asterisk_24.0.0.orig-pjproject.tar.bz2
+ 19a02ed4e02721209b2880273c5fb308 2466402 tlania-asterisk_24.0.0.orig-sounds-en.tar.gz
+ df2417db54687b1b935fc01e2ebec004 26477455 tlania-asterisk_24.0.0.orig.tar.gz
+Checksums-Sha1:
+ f030958a2a5ef429482bcaec19c482b800635ddf 21072 tlania-asterisk_24.0.0-11.debian.tar.xz
+ a5d88819ff2c1eb02683d1761030f9a028e1ebd4 2647 tlania-asterisk_24.0.0-11.dsc
+ f40fd6ea03dfe8d72ada2540b2288bfdc006381d 15359473 tlania-asterisk_24.0.0.orig-moh.tar.gz
+ 836a92da310155082fc5f5f21a64f48372ef0e31 8975382 tlania-asterisk_24.0.0.orig-pjproject.tar.bz2
+ 721c512feaea102700d5bdce952fdc0bb29dc640 2466402 tlania-asterisk_24.0.0.orig-sounds-en.tar.gz
+ b80c9e60a0e95b0f775de8be501b407ddc4df88e 26477455 tlania-asterisk_24.0.0.orig.tar.gz
+Checksums-Sha256:
+ 9a6ad74ee492aa4ff8805652d2158222fade2a3911af92d6f010e878df97da6a 21072 tlania-asterisk_24.0.0-11.debian.tar.xz
+ d8c4ae03081d14f5e0966c7e7255cf5506d4e0a1d4e80c6f9a1406634e5e321d 2647 tlania-asterisk_24.0.0-11.dsc
+ 449fb810d16502c3052fedf02f7e77b36206ac5a145f3dacf4177843a2fcb538 15359473 tlania-asterisk_24.0.0.orig-moh.tar.gz
+ 04b2eb1f0f01aa0ad1945b167171843448a51aa6b7c3e806496d434f13a112b7 8975382 tlania-asterisk_24.0.0.orig-pjproject.tar.bz2
+ d79c3d2044d41da8f363c447dfccc140be86b4fcc41b1ca5a60a80da52f24f2d 2466402 tlania-asterisk_24.0.0.orig-sounds-en.tar.gz
+ ece42a75bc965180007c56b03f2fd1dc8484eb84fc4cddc090db0ee5d5da1af9 26477455 tlania-asterisk_24.0.0.orig.tar.gz
+Checksums-Sha512:
+ 7c6ac6bab601969c49dbbc9cde7f97e0f09afd2a35f363c258993fcb2ba502b5814e176d6f2916e0a633fdff86d3bbad08268ef91c1d3a0d2c9c3c3031f902e0 21072 tlania-asterisk_24.0.0-11.debian.tar.xz
+ bc9a345211e7d503795e98bfdafad31c65a3c9c83ce23f28456ac94c23fa0d56bd3a84982d20a573e91a2e3e80aa101796e0c0f4c1dec717bde422bf420edfac 2647 tlania-asterisk_24.0.0-11.dsc
+ e8fefcac32ac88735519f3f9df766d77d1007c8e98952c396943966dd554d4237177f7fbfbb707a838b5f4d479c13c6b4bfecd62d78ba5ea40b248d1bf007872 15359473 tlania-asterisk_24.0.0.orig-moh.tar.gz
+ b523b3761aab8931ad2a940d107861caf346e3c5cf9b12d23b5b267b8f3b4758ee842b401f1199c3ceb7e78bbaf0d2a167d2574222c51e6016586eb2caa1e33d 8975382 tlania-asterisk_24.0.0.orig-pjproject.tar.bz2
+ ae2b1f871de207bf7493574a30d65379668293410f8e82232caf4976dedd0031c3f328af82e7f4e77e3de9b62f5d12d7b4f578b9a1ff89c4134225e0ba0401c9 2466402 tlania-asterisk_24.0.0.orig-sounds-en.tar.gz
+ b50df442e71940ffcc92a1cb49de61898186e52eb1e023f7b4c1eeeef35a0e37e54e929b34a83e57953d1fc5919abbf371299d8aca5afef3c677542c57e4ee44 26477455 tlania-asterisk_24.0.0.orig.tar.gz
+Homepage: https://www.asterisk.org/
+Package-List:
+ tlania-asterisk deb comm optional arch=amd64
+ tlania-asterisk-dahdi deb comm optional arch=amd64
+ tlania-asterisk-dev deb devel optional arch=amd64
+ tlania-asterisk-moh deb comm optional arch=all
+ tlania-asterisk-odbc deb comm optional arch=amd64
+ tlania-asterisk-sounds-core-en deb comm optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-asterisk
+Vcs-Git: https://github.com/tlaniapbx/tlania-asterisk.git -b debian13
+
+Package: tlania-config-helpers
+Binary: tlania-config-helpers
+Version: 5.0.0.13
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-config-helpers
+Files:
+ e72c573ee9206d05c8fc5442e63cb1eb 625 tlania-config-helpers_5.0.0.13.dsc
+ 7c4e958369e8caaf345f378980befda0 131368 tlania-config-helpers_5.0.0.13.tar.xz
+Checksums-Sha1:
+ 75b4406fbe87607fb22a424753ed79858e514548 625 tlania-config-helpers_5.0.0.13.dsc
+ a40218b2b61657af4995586efbba3fb7c1e45c2d 131368 tlania-config-helpers_5.0.0.13.tar.xz
+Checksums-Sha256:
+ 9bd4336746e5624cd6590581a90d9435e4ba212a1abd6a43cea8ba04c7e084c8 625 tlania-config-helpers_5.0.0.13.dsc
+ e216a04fef60096fe5b17dcfeb5e1fc14fe883f6fe9bd1d9d4dba4c9b44f57ea 131368 tlania-config-helpers_5.0.0.13.tar.xz
+Checksums-Sha512:
+ 7b8a0e09da3942e0f404726081978f7ab3c1fe2943403671569e283d55956e1df2171b4881fd051ce164f389fabd8c8062bdc2245b2187e2eb7ad1c4a0daa293 625 tlania-config-helpers_5.0.0.13.dsc
+ c421dde798c2cedf85f43be8de5727b26f45b5fce23b1db5379afc140668d1079882ab90c8dbb8c4d3eb65bcdcc4b08c08c520c4f5f9cdf9d1abb59e9c8a46f6 131368 tlania-config-helpers_5.0.0.13.tar.xz
+Package-List:
+ tlania-config-helpers deb admin optional arch=all
+
+Package: tlania-control-panel
+Binary: tlania-control-panel
+Version: 5.0.0.10
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-control-panel
+Files:
+ bd6bc5867001b9977cd42a94466c2ab7 815 tlania-control-panel_5.0.0.10.dsc
+ 437f98c642856c3dd24c97d5d54ae4e3 423816 tlania-control-panel_5.0.0.10.tar.xz
+Checksums-Sha1:
+ f54c7b8119262c57d183bc2ae79d76a002f417d8 815 tlania-control-panel_5.0.0.10.dsc
+ 444b9c9bdd8255bd5aa37f3f4d48b5ca332206ce 423816 tlania-control-panel_5.0.0.10.tar.xz
+Checksums-Sha256:
+ bd796b2c537353b40c8904a98e9d5ea22888744ec9e9d08ce7a401f158ec13aa 815 tlania-control-panel_5.0.0.10.dsc
+ a5dc1f8af2e66b566fa33ec22e8b4dadd58442bcb68d5a894f7911ff11fc347b 423816 tlania-control-panel_5.0.0.10.tar.xz
+Checksums-Sha512:
+ f792181dafcd0c4acb43acc71ff5cb1a984df1df15ac1a5b5a05effe2981afd919f182c13226b25e5725205d4000b1058a474440faf0a56b9c7dd3fdbca76809 815 tlania-control-panel_5.0.0.10.dsc
+ 3e41e08a7684dc9a09f9c06ebde5171da5568294a6afe5fe0ab443cfe800cfe32c0585bae131bd4493ba0179cf65f869161cd29d71acc1658710a9e7e3769aff 423816 tlania-control-panel_5.0.0.10.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-control-panel
+Package-List:
+ tlania-control-panel deb web optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-control-panel
+Vcs-Git: https://github.com/tlaniapbx/tlania-control-panel.git -b debian13
+
+Package: tlania-email-admin
+Binary: tlania-email-admin
+Version: 5.0.0.38
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13), dh-sequence-installsysusers
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-email-admin
+Files:
+ 9b07a3d72d6dcf818f2180ed020ff24c 830 tlania-email-admin_5.0.0.38.dsc
+ 204d5dd372b02d617ef92ab6f344565c 2329108 tlania-email-admin_5.0.0.38.tar.xz
+Checksums-Sha1:
+ 48f14ecb66f93f3dec5966aebd3eaf7f3b64d5c8 830 tlania-email-admin_5.0.0.38.dsc
+ 3d56ae4cbb8113893a8c3a90688c2e84e874c075 2329108 tlania-email-admin_5.0.0.38.tar.xz
+Checksums-Sha256:
+ 79fe2c4a774faf03539b5c87403203bf97ee0dd8a96b64b80ab21488f0916e1a 830 tlania-email-admin_5.0.0.38.dsc
+ b340d99abb487e422d613b704024a63b0b4165b424bcb96f5b155b9ef0456aee 2329108 tlania-email-admin_5.0.0.38.tar.xz
+Checksums-Sha512:
+ 519f17f8ccc8926f58f09b3f934d191742af91e6c779bc7e6ff6cfc9226fd3aca35b62d93620090d1cad5d2692ec3aa913ce3f03b71e4f17efbd8e73e28ce42c 830 tlania-email-admin_5.0.0.38.dsc
+ afde3f5e8eb66899761977855081e205c60fcff2e8da2bda1fb1e5abc2ee2bb5b8ea034aed93dab351318055f461120cfb0edee8285e2e5a6cc8e7ecf6d4aff7 2329108 tlania-email-admin_5.0.0.38.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-email_admin
+Package-List:
+ tlania-email-admin deb mail optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-email_admin
+Vcs-Git: https://github.com/tlaniapbx/tlania-email_admin.git -b debian13
+
+Package: tlania-endpointconfig2
+Binary: tlania-endpointconfig2
+Version: 5.0.0.24
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13), unzip
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-endpointconfig2
+Files:
+ 8345e45389ce7c0eb7526fc7069003c4 844 tlania-endpointconfig2_5.0.0.24.dsc
+ 53089d34c0e5f4828f9a33d9655c2103 2894836 tlania-endpointconfig2_5.0.0.24.tar.xz
+Checksums-Sha1:
+ 81754ed59ec1d44b12c2f64f46cc3d874b1fc8f3 844 tlania-endpointconfig2_5.0.0.24.dsc
+ 94deed2e8c88146c220d5a6e308e7e7e62f5d114 2894836 tlania-endpointconfig2_5.0.0.24.tar.xz
+Checksums-Sha256:
+ 4b4d092c3d39faa0ef1ec3a1dc1873280c2f3ab2522cd5436f8174f150bef725 844 tlania-endpointconfig2_5.0.0.24.dsc
+ 263f29f9602d6d7b7d295bc05f1ed60acd5cda6aeed97be70292cbbdf4bd59da 2894836 tlania-endpointconfig2_5.0.0.24.tar.xz
+Checksums-Sha512:
+ 3ce0e6aade7304b65211d3a6844457f6179b8f42e11a871fcd1bb85f77a770fec9c6fc8b1a9355973a03e6660075601bb9abf7cb1f4bbb6a55ae0af77cdcfff8 844 tlania-endpointconfig2_5.0.0.24.dsc
+ 1793d2f26fdba4e4f30922b218afa42e540c41d0169417e976c7214be4e4d0c22b767959e5c0761bcc51b7548e71a33d87ca0c14e2d0179ea9d6498106bfa072 2894836 tlania-endpointconfig2_5.0.0.24.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-endpointconfig2
+Package-List:
+ tlania-endpointconfig2 deb comm optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-endpointconfig2
+Vcs-Git: https://github.com/tlaniapbx/tlania-endpointconfig2.git -b debian13
+
+Package: tlania-extras
+Binary: tlania-extras
+Version: 5.0.0.9
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-extras
+Files:
+ d1137ac38a55d189e36d9e46e15d20ef 748 tlania-extras_5.0.0.9.dsc
+ 256b2be60354f76fc45e6c8750258883 167732 tlania-extras_5.0.0.9.tar.xz
+Checksums-Sha1:
+ 16fb65bb3be7d220800801768ecaa54c99cec3e0 748 tlania-extras_5.0.0.9.dsc
+ 7ca668626bbeeb63ff301f968572addeb7a282a2 167732 tlania-extras_5.0.0.9.tar.xz
+Checksums-Sha256:
+ 5da3ce73af3efa73fcf907dfb90291c963c94393bd8c638a1082682530a3f73a 748 tlania-extras_5.0.0.9.dsc
+ c2757b579fca21d6a36b0b34be2ace97a8492840204db3a2bbb673be778ef658 167732 tlania-extras_5.0.0.9.tar.xz
+Checksums-Sha512:
+ b6e8a054e1b21a386d21748357347e7cfe5265f5601d4487727ef38ed6d1c85a39f5eb20675d5fa1dbd072018581bae118176ce9347bb59f0b890d458499ca72 748 tlania-extras_5.0.0.9.dsc
+ 69560494563df558c94e4ec4176e8423af31c558eac11fefcbe4aafc12e6f3ffbf096c131e2e36bb60193af228bf0d1a0dc280b497a8e3d69b0c446c519ca015 167732 tlania-extras_5.0.0.9.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-extras
+Package-List:
+ tlania-extras deb web optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-extras
+Vcs-Git: https://github.com/tlaniapbx/tlania-extras.git -b debian13
+
+Package: tlania-firstboot
+Binary: tlania-firstboot
+Version: 5.0.0.19
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-firstboot
+Files:
+ 07db7ae67352729f63943dc606184df0 781 tlania-firstboot_5.0.0.19.dsc
+ 35ef207335ec34eb6aae850e6a6eefd8 170440 tlania-firstboot_5.0.0.19.tar.xz
+Checksums-Sha1:
+ 1148651b48ea12215401256dcd221aa9f3d8c6cc 781 tlania-firstboot_5.0.0.19.dsc
+ a8f97d25791156448989370a5fb6af8c87155a7a 170440 tlania-firstboot_5.0.0.19.tar.xz
+Checksums-Sha256:
+ 40aede7b229234e7a861ba710ce7a00774afa8e2e54dbea47adb5d02d4c29611 781 tlania-firstboot_5.0.0.19.dsc
+ 48c92c8e722222a2e1efd7abfa285cceb70821a8e0411819459ac05b1772f185 170440 tlania-firstboot_5.0.0.19.tar.xz
+Checksums-Sha512:
+ 2eff3635421f74a51465147cb78582331cd18c040e632d155bba8280bfc684c967fd3d24f09de41439e12ea53964998f70f447b9a448b980a4f73a9fde274e53 781 tlania-firstboot_5.0.0.19.dsc
+ 1737e09c2ff90d95420a297e90588f0d04b89bc47ceb2f9d5c3d58e443adb4772f7e77abccf000b4f44d3e33667ebab6e54b10b57072fcf34bb50a2b147104de 170440 tlania-firstboot_5.0.0.19.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-firstboot
+Package-List:
+ tlania-firstboot deb admin optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-firstboot
+Vcs-Git: https://github.com/tlaniapbx/tlania-firstboot.git -b debian13
+
+Package: tlania-framework
+Binary: tlania-framework, tlania-framework-themes-extra
+Version: 5.0.0.55
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13), dh-sequence-installsysusers, sudo
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-framework
+Files:
+ c9de9055889d1e4e2033dd85667ea686 775 tlania-framework_5.0.0.55.dsc
+ 0cd4d6b8eaf87466542973411752ebee 8878792 tlania-framework_5.0.0.55.tar.xz
+Checksums-Sha1:
+ 948c838493551cd8e02dd1b55b01f17c487724e5 775 tlania-framework_5.0.0.55.dsc
+ eeea554ae46bae535525c0d4ff03225f709609aa 8878792 tlania-framework_5.0.0.55.tar.xz
+Checksums-Sha256:
+ d43b3f1bb6468633205ce949b0807de05663da4265acc45608ab6bd45296663b 775 tlania-framework_5.0.0.55.dsc
+ 50b0bff712b36e38a31e6c71c0a8ccd2f6fba11c86f67caac323109f201ec7f4 8878792 tlania-framework_5.0.0.55.tar.xz
+Checksums-Sha512:
+ 9876cb2bf268f17008bd58ac72e5bd729e59cc82dd9cc131178eae98caef2fc5bded10d37ed40ff8e54a58f847e1e24387ddacd69496a2398f497e9cce7d8442 775 tlania-framework_5.0.0.55.dsc
+ 8847efc0a06da2c495180cd197b484649eab805bb7b8b216d74537532304c55e07316d3785d58cd25eb77c00f33142f20da19e8d7d583484bc46e18d22578296 8878792 tlania-framework_5.0.0.55.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-framework
+Package-List:
+ tlania-framework deb web optional arch=all
+ tlania-framework-themes-extra deb web optional arch=all
+
+Package: tlania-geoip
+Binary: tlania-geoip
+Version: 1.6.12.10
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13), libgeoip-dev
+Architecture: amd64
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-geoip
+Files:
+ f11dbea81f60df04c18d0e85930a242c 767 tlania-geoip_1.6.12.10.dsc
+ e9adfcdfb786868888abd6974762985d 127512 tlania-geoip_1.6.12.10.tar.xz
+Checksums-Sha1:
+ a48daef85ca282f4cfe348d1070a5bfb00b84774 767 tlania-geoip_1.6.12.10.dsc
+ 08ae1f7b855c62ac8f4359d57b762e31c05d5add 127512 tlania-geoip_1.6.12.10.tar.xz
+Checksums-Sha256:
+ 186fdc3530e7d356cbf7a8c5724bee4ca917cdb987798471c86a8a057978a999 767 tlania-geoip_1.6.12.10.dsc
+ 2563170a9e09b29ef33c9c2ed93138ff22a1f97f291293939b6bc9d73a7677c1 127512 tlania-geoip_1.6.12.10.tar.xz
+Checksums-Sha512:
+ 4a34717955738a18af50ea04c58055ec0b19fd4dd012f7366afc1b550e1f6aeb55540314839539b656dfd8db09f40f9742f25c9b91356a5a5aa13c63f43d9196 767 tlania-geoip_1.6.12.10.dsc
+ 94c0bc5119138cc32595ce94c0c36a970e96055e8e275207b0608b2e0a4e16b808c0e26ef2d4da8f78fff643e0aff6246007c35bff3a59079f87b6ea7fc3f2ee 127512 tlania-geoip_1.6.12.10.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-geoip
+Package-List:
+ tlania-geoip deb admin optional arch=amd64
+Vcs-Browser: https://github.com/tlaniapbx/tlania-geoip
+Vcs-Git: https://github.com/tlaniapbx/tlania-geoip.git -b debian13
+
+Package: tlania-my-extension
+Binary: tlania-my-extension
+Version: 5.0.0.9
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-my-extension
+Files:
+ 3819097ba58c57de599ac3f8abe6a7d4 802 tlania-my-extension_5.0.0.9.dsc
+ 41caddf3d720b2551ab6fadf36cef31f 417972 tlania-my-extension_5.0.0.9.tar.xz
+Checksums-Sha1:
+ 576913788472b6ac9395de7e34fee020929e0412 802 tlania-my-extension_5.0.0.9.dsc
+ fa10e618b1e14884ce89ff66e47cbc0cc0651420 417972 tlania-my-extension_5.0.0.9.tar.xz
+Checksums-Sha256:
+ 5edfac44424d4d55f904f326ec429a6c0f830b4b8e942885c2549cf3a83d5e58 802 tlania-my-extension_5.0.0.9.dsc
+ f3742ccc6a52b80a303ee7ffdb7895adb0637bcda1960b0dd70771e52d642e0b 417972 tlania-my-extension_5.0.0.9.tar.xz
+Checksums-Sha512:
+ b1b5df890876ecbe6c87d75481e7a3b334f4a9624ea010ff2543fab0f4b49dd108ac3f602223472e22021cf6bd87afe43c356d208ed9d91161c85ff50817bc48 802 tlania-my-extension_5.0.0.9.dsc
+ 2ccbbd1a14c42614f0df1fdb19e8dd0554046206d926c8e61650ea061c131c3a04f3e18ebafd7ac3f24c0586cc5d7f2b9bcb932f36047ee72373addaea0fb7ca 417972 tlania-my-extension_5.0.0.9.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-my_extension
+Package-List:
+ tlania-my-extension deb web optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-my_extension
+Vcs-Git: https://github.com/tlaniapbx/tlania-my_extension.git -b debian13
+
+Package: tlania-packetbl
+Binary: tlania-packetbl
+Version: 1.0.10
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13), libdotconf-dev, libldns-dev, libnetfilter-queue-dev, libnfnetlink-dev, pkgconf
+Architecture: amd64
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-packetbl
+Files:
+ 3cd05b8b6b61a5b8965c23de7ecc4006 848 tlania-packetbl_1.0.10.dsc
+ d45bc57ea6c62377519b73208866a168 188700 tlania-packetbl_1.0.10.tar.xz
+Checksums-Sha1:
+ 602c3eef2cae23951858cb741150bb01c9151e17 848 tlania-packetbl_1.0.10.dsc
+ 76c4e13ff9275845fcef60f47e2160b9fa14956b 188700 tlania-packetbl_1.0.10.tar.xz
+Checksums-Sha256:
+ 8eab92e89cca92b9e377d88639e5779820211e76b4f9adb614f3157eab768b5f 848 tlania-packetbl_1.0.10.dsc
+ c301be99f77392a8b0c0e1f1788a2dc22997851607f9585e7ba7792e81ddca38 188700 tlania-packetbl_1.0.10.tar.xz
+Checksums-Sha512:
+ aae153978562bd066952a35d249876838e408336b105195d78d56cc928352f7c775a22e425b970543176ae4c6ce2bdeb4995ccd0cd6c7d0084e0eb1fb467e776 848 tlania-packetbl_1.0.10.dsc
+ fc7745ca17da60849ad6fd3613fd8a416e6fad2b7d95a02f3d3a9ba96aded0a43d6300678a3ece424d08ad884162914d12fdc49fe60ae9699fe0f5464e509b06 188700 tlania-packetbl_1.0.10.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-packetbl
+Package-List:
+ tlania-packetbl deb admin optional arch=amd64
+Vcs-Browser: https://github.com/tlaniapbx/tlania-packetbl
+Vcs-Git: https://github.com/tlaniapbx/tlania-packetbl.git -b debian13
+
+Package: tlania-pbx
+Binary: tlania-pbx
+Version: 5.0.0.26
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-pbx
+Files:
+ 765d7861cdedac81ca918af0298132c4 729 tlania-pbx_5.0.0.26.dsc
+ 1cd7a6c07f27b1b474bb3cb7f60e7606 9561232 tlania-pbx_5.0.0.26.tar.xz
+Checksums-Sha1:
+ a2a90566f68a469b3b17b85140634fa307e9a3e0 729 tlania-pbx_5.0.0.26.dsc
+ 5a98479abdda0a7613baba93dd686c3094c8361c 9561232 tlania-pbx_5.0.0.26.tar.xz
+Checksums-Sha256:
+ e6e212ab0b084c10ae25409975219a942052fd0c0bcbc48ce93f5e83ad8dba99 729 tlania-pbx_5.0.0.26.dsc
+ ba778d64e4388a4125a9787f58f355b6520543372710e5012f130f9abc0f43c4 9561232 tlania-pbx_5.0.0.26.tar.xz
+Checksums-Sha512:
+ 3f38f1dd106a79d23bfc038f3787e8dfde2d895c82f10c11beb04714b44e20b5b5ea7fa8ecca3fbe05e8c7e0336f1ceb30b9f72e5cf1cc8dfef63c1901236e1c 729 tlania-pbx_5.0.0.26.dsc
+ b1142b8149c29273929299926be10b8133b7fdf698221cdb88548e05644b854c2f445c97e32154d29d3d12bafc9fd0e7ee4272fe2e3ebeb4c203b8856fb51af2 9561232 tlania-pbx_5.0.0.26.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-pbx
+Package-List:
+ tlania-pbx deb comm optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-pbx
+Vcs-Git: https://github.com/tlaniapbx/tlania-pbx.git -b debian13
+
+Package: tlania-portknock
+Binary: tlania-portknock
+Version: 5.0.0.7
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13), libpcap-dev
+Architecture: amd64
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-portknock
+Files:
+ 03aae76b05a5a10d9e9ab135fe2dfd9f 794 tlania-portknock_5.0.0.7.dsc
+ 1016a9e397e4a37a5238c572673e13b6 119636 tlania-portknock_5.0.0.7.tar.xz
+Checksums-Sha1:
+ 252ee13a750d92c4bd492db457ac17b208d0761b 794 tlania-portknock_5.0.0.7.dsc
+ cf248e1fd07db4e89e6a7b68c02e250383f22e3b 119636 tlania-portknock_5.0.0.7.tar.xz
+Checksums-Sha256:
+ 78a4736dcd8e331ee7adf24d0b487e06f59c5ef2fe0c5f66d07dcc4c10c10020 794 tlania-portknock_5.0.0.7.dsc
+ 219cd0f8d84f6381c66673e95e7125d0c6d8b097d46eff5256ea7b74cb3a691f 119636 tlania-portknock_5.0.0.7.tar.xz
+Checksums-Sha512:
+ 97fef8e5a04e574ef54aed6cb6031a3242c5fd2c3d2f6f06acad07c4429db65ba00bd4a645a8a8d35a3946b1a40c677ba7970e818a2cb466eaf23a1b84a7f2e2 794 tlania-portknock_5.0.0.7.dsc
+ e9164224d727259c14b184503a6d3d0b0a4ac6c2017a4a83f14f10e4cc2895e4a7f69981191a96ce7972b4ba2edef8ff1f5042535a5d96b4bf388ff50419830c 119636 tlania-portknock_5.0.0.7.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-portknock
+Package-List:
+ tlania-portknock deb admin optional arch=amd64
+Vcs-Browser: https://github.com/tlaniapbx/tlania-portknock
+Vcs-Git: https://github.com/tlaniapbx/tlania-portknock.git -b debian13
+
+Package: tlania-prosody-auth
+Binary: tlania-prosody-auth
+Version: 1.0.12
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-prosody-auth
+Files:
+ 042c7454ad7b09e1c88b7caf71d8a6ba 798 tlania-prosody-auth_1.0.12.dsc
+ eb502a3a7fac9d793357a9eb2ef5fe90 127872 tlania-prosody-auth_1.0.12.tar.xz
+Checksums-Sha1:
+ 0b019c15d8a0dff5ac30aeac109e44546c69bfd5 798 tlania-prosody-auth_1.0.12.dsc
+ 9550839dfd17b711ed57e1468a0bcb91547fa1e5 127872 tlania-prosody-auth_1.0.12.tar.xz
+Checksums-Sha256:
+ 3c4eb0b7d9747bfb24e81d4ae15a3520bbc5326a20035e059ef3e1f46dab2b3e 798 tlania-prosody-auth_1.0.12.dsc
+ 2d16040d7bc2845d0d4b4743312c486d4db70ecc3efba85129545094ba41fafe 127872 tlania-prosody-auth_1.0.12.tar.xz
+Checksums-Sha512:
+ 6c56b7c44c5bdaf6bbb8a16ebe17e6eb7640c3968c7f3dd2e86e29f1c531f2a24a2e344d4ffbb9b95c1a239bb2871ad0f6ec0a3da184103a0c25d771e51d37c5 798 tlania-prosody-auth_1.0.12.dsc
+ a10c539b111c8ee02dca17630049d14f7f1beb5d99f46a69602613bf332d20d5d57c33c76375c089213e4cbb0902f03e8623e27d9a5d556a38d00a3879c2df48 127872 tlania-prosody-auth_1.0.12.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-prosody-auth
+Package-List:
+ tlania-prosody-auth deb net optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-prosody-auth
+Vcs-Git: https://github.com/tlaniapbx/tlania-prosody-auth.git -b debian13
+
+Package: tlania-release
+Binary: tlania-release, tlania-archive-keyring, tlania, tlania-branding
+Version: 0.1.0~alpha3
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13), gnupg
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-release
+Files:
+ c8980334f7560ac3ff561894680e5680 971 tlania-release_0.1.0~alpha3.dsc
+ 85105eed684f2715d23080d1cf9409d5 148344 tlania-release_0.1.0~alpha3.tar.xz
+Checksums-Sha1:
+ 5436a9200a599bad8c5fecec0ca83499be44ae59 971 tlania-release_0.1.0~alpha3.dsc
+ d0f9f7115cdd85b881e4c289e22c8ab9f9174321 148344 tlania-release_0.1.0~alpha3.tar.xz
+Checksums-Sha256:
+ 752725ae4e9cb141d0c95084dd371e6845720a04392be67cf9c3112819a44bad 971 tlania-release_0.1.0~alpha3.dsc
+ a73f129a4bf67431afc8a1b4ebe752a4c7eae2a9f6ee9ee89c462c220fcec4fc 148344 tlania-release_0.1.0~alpha3.tar.xz
+Checksums-Sha512:
+ 4affacd392d4f47c32529c42ce77d845664f1efa5927eca59c4f065c0f9a6af563849cc20182c922c2d2328cfd8d42a58cfa5c1c0d90a771eeb9df5e5e644e6e 971 tlania-release_0.1.0~alpha3.dsc
+ 3b1f682bd72e5b33c322518e97f1f69cc5475b17496ee5c87e70af91fec48bc5ebdc66992ac7ddad5ad50489c4077aa5a4d740f8b9acd2eb9b01e72b0a929063 148344 tlania-release_0.1.0~alpha3.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-distro
+Package-List:
+ tlania deb metapackages optional arch=all
+ tlania-archive-keyring deb misc optional arch=all
+ tlania-branding deb misc optional arch=all
+ tlania-release deb misc optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-release
+Vcs-Git: https://github.com/tlaniapbx/tlania-release.git -b debian13
+
+Package: tlania-reports
+Binary: tlania-reports
+Version: 5.0.0.16
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-reports
+Files:
+ df05a97f64017ff507e8894576de8f26 764 tlania-reports_5.0.0.16.dsc
+ 2a37e175ffc08f40aa6f70070cd27991 5564760 tlania-reports_5.0.0.16.tar.xz
+Checksums-Sha1:
+ 3497d59f674940fa46ddab7fed61a271032e8536 764 tlania-reports_5.0.0.16.dsc
+ 252d2f52f490460ea97eee624259e5b7f03b6ec0 5564760 tlania-reports_5.0.0.16.tar.xz
+Checksums-Sha256:
+ 66dd0da21c3bb04fd32b893861c2cf3b773c22c2a5d172942b5362c6b262843c 764 tlania-reports_5.0.0.16.dsc
+ 278e6ef9172290ab252d755ecaaddfdec9455b9e9357a82e881c0c9327883264 5564760 tlania-reports_5.0.0.16.tar.xz
+Checksums-Sha512:
+ 8ed4ebb647aa97806643860ca0755a2b3f2b8595c35a42b4381a18a04f819469951a416b26e0ad6e2aa3cd015a9a5da3dacd26a05166b584f7db8ceb9570bf1f 764 tlania-reports_5.0.0.16.dsc
+ a97d3f6e53496e0adf9a1309e96b019672e0327196777f6dd7d05226442498a17310627e6994649e24260ed815ecb581740e0f847f4627b3139dea24211bbe71 5564760 tlania-reports_5.0.0.16.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-reports
+Package-List:
+ tlania-reports deb web optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-reports
+Vcs-Git: https://github.com/tlaniapbx/tlania-reports.git -b debian13
+
+Package: tlania-security
+Binary: tlania-security
+Version: 5.0.0.27
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-security
+Files:
+ 5e505246f8276abf4718a8310da9bee7 775 tlania-security_5.0.0.27.dsc
+ 8da2e5208cb0c6f764959f919bafe5c4 2544076 tlania-security_5.0.0.27.tar.xz
+Checksums-Sha1:
+ 736bc4bdc1224e5bdfb33f0d934376c7877d2c6d 775 tlania-security_5.0.0.27.dsc
+ f7ce4052a435c9d004aaef7e322ae8aefd91505b 2544076 tlania-security_5.0.0.27.tar.xz
+Checksums-Sha256:
+ b8c97b7b25aa7ee45bf47111acfc014ef0139ceccb770d1398c7ab7d73634409 775 tlania-security_5.0.0.27.dsc
+ 9038d470fc908b0ca603fc205241ebe60cad5530dfde7a1ebed5740e71fdf980 2544076 tlania-security_5.0.0.27.tar.xz
+Checksums-Sha512:
+ 1a45fe5caea6221468b77c7f20eb0f54e6483a88fffcd4ac19a2dffb3eac760c810cff2c9846b04fd8c30e59b306a776b6a19d79c5c8eb31bc9b555fa6be18f0 775 tlania-security_5.0.0.27.dsc
+ ca42f72c96b5616340302ab1716858a485a9a658bcdb6b206c0fb05924b786b58225e6baf507d8f4b1080178f7770c839cb1d5bc54728179c74533d4b2f18468 2544076 tlania-security_5.0.0.27.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-security
+Package-List:
+ tlania-security deb admin optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-security
+Vcs-Git: https://github.com/tlaniapbx/tlania-security.git -b debian13
+
+Package: tlania-sounds-es-mx
+Binary: tlania-asterisk-sounds-core-es, tlania-asterisk-sounds-extra-es
+Version: 24.0.0+1.0.0-3
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (quilt)
+Directory: pool/main/t/tlania-sounds-es-mx
+Files:
+ 7bded2d82fa6cc4cffa1fb73611453b9 9764 tlania-sounds-es-mx_24.0.0+1.0.0-3.debian.tar.xz
+ 74f5ff1b92ad10bc46eec53d0034ccda 3605 tlania-sounds-es-mx_24.0.0+1.0.0-3.dsc
+ 00c324ba6841d2de949d22a5e345889f 10197903 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-alaw.tar.gz
+ 9c01cfe813167176ed99dc8551cbd209 11057315 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-g722.tar.gz
+ 41998ad5cb630a0529a66e1619800ebd 10750829 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-ulaw.tar.gz
+ 15b5e161496063da8254bdb4a519185b 16954246 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-alaw.tar.gz
+ f5fe0cb18391e5d772cf9ba0d9d1ff68 18356411 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-g722.tar.gz
+ 2d7d675b9a99304126e1db201de07266 4260918 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-gsm.tar.gz
+ 1b2ad4785929aaa35fd3783a702b96b7 17916159 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-ulaw.tar.gz
+ 24a6fd5553d41ca0a3a81d25ff854afd 2573062 tlania-sounds-es-mx_24.0.0+1.0.0.orig.tar.gz
+Checksums-Sha1:
+ 2d9f5e55b54ea56b32ce2142db703ea0a9af4924 9764 tlania-sounds-es-mx_24.0.0+1.0.0-3.debian.tar.xz
+ 0cdddc58de33bb3f91ef3467eb681a68b140a284 3605 tlania-sounds-es-mx_24.0.0+1.0.0-3.dsc
+ 7fc1cb163945a223d0d74248fbbe5242abd1159a 10197903 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-alaw.tar.gz
+ df456edc63d4fe7c764820f56e87a7f84d09bd0d 11057315 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-g722.tar.gz
+ 5ae5d0a18675e2bb7e79388b12335e93f35d7947 10750829 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-ulaw.tar.gz
+ 31579fa68ecc441c390acc5891ba3c6ec88c6658 16954246 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-alaw.tar.gz
+ d635b5e9b98e16246bf48c05dd932d366ab4fe20 18356411 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-g722.tar.gz
+ 2c4ea4d8bcd42aa733d72def980b16fe78510a34 4260918 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-gsm.tar.gz
+ d3e7e2713f6037cf4f2a4e058b377ce072d0d6ab 17916159 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-ulaw.tar.gz
+ 7be8ac4ca7b1e0af6d7128c21fc7b524668b4400 2573062 tlania-sounds-es-mx_24.0.0+1.0.0.orig.tar.gz
+Checksums-Sha256:
+ 44db6c675dd6cfd5b4cca3c297bbaf44566feb2e277ee204312f6de69003519c 9764 tlania-sounds-es-mx_24.0.0+1.0.0-3.debian.tar.xz
+ e51c7758d70714872fac5ba3bb9bc18ab0b79b8aceddff0726cbefeee1463aab 3605 tlania-sounds-es-mx_24.0.0+1.0.0-3.dsc
+ 5f72f23c6822d4b9ebfcaadf83f16eef4a3f219b1d2e57f1f8ca5674862ef117 10197903 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-alaw.tar.gz
+ cfa1be802442dec6bfcda44e82193de7f62f3a591b5aaa283467c6c04bb00aca 11057315 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-g722.tar.gz
+ 3c119761d51f84df704135aac1e09c7421b362648cc89a5d275a34b0372f47a8 10750829 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-ulaw.tar.gz
+ f71d395f37c219fa21e229eecb9b6d0feb7cfa80c3efdc41beda25d7a3683166 16954246 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-alaw.tar.gz
+ df51c0c1594ad2a5c956845a5c9dacd9df2ac69446f96441272b0443723d9f06 18356411 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-g722.tar.gz
+ ca6553f7959db26c2f549b3159f7bb0ed99f619016db88bb6ec3b6cf1bf69e31 4260918 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-gsm.tar.gz
+ 196c4189f62a266a2f8484dc07506bd5966148142ed6c4609c70064aae50b10f 17916159 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-ulaw.tar.gz
+ e1e3a9fa3fb2abae0ee40ff4de13f2aa488494efa7c89e05841491e073f4cd3e 2573062 tlania-sounds-es-mx_24.0.0+1.0.0.orig.tar.gz
+Checksums-Sha512:
+ 4a729a93eacdb9650d7a465fcfd74a13f431e70f1a0d4e2495631eca3803a7dc0a60fd8b5759a471d9d949280f28ff32cfcc3c50543605e4728cca27e17a03d0 9764 tlania-sounds-es-mx_24.0.0+1.0.0-3.debian.tar.xz
+ c560d695b99c0e3010eb917513c4629369427c9c120d2d51f3c89de6cc344424d68ac7adaca262db323536387811d81d1a20bed3e60af91b6b8fc6e0b28bae46 3605 tlania-sounds-es-mx_24.0.0+1.0.0-3.dsc
+ c5e247b794b20d90653dbde541fb026db61a7a0606fc22e305b45bf25708e301b0948ac170533c6cb39b6cebb633300085abd80f3b514bc2118e97742d43ccd2 10197903 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-alaw.tar.gz
+ fcada27c441606e747f0a9ff78d0e88bc2f774ce30a6d1d4b6ae8f3a55dfc748395f8762bdeac190f848827e56254dcb09841337ca2166f618e7505322af0d76 11057315 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-g722.tar.gz
+ bcd30ad8bab1b08ac473d8a3199d4f94e63e1517f13ca298f58e962e51fecb0452d4c94683233140dc490ec27cdf76ba80b2dfb9a4332849c348802f92669c1b 10750829 tlania-sounds-es-mx_24.0.0+1.0.0.orig-core-ulaw.tar.gz
+ 38c38cc97d4c67c0192f9a1fd27484828edb9d82bda05bfb081c74595c7c28dca5e8a6d2d1d2b786c7b8cada55bdbd02f6d3b223c457aae164c7434567906032 16954246 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-alaw.tar.gz
+ a7e9bb7ae810278b11cbe6e534750fffda4960fc6eb76a717499dd596181ad5a43b0e68a69c9a89f4e242f556cfbc595079b87fd6bcbafd60d04a89bd35595da 18356411 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-g722.tar.gz
+ 49612bc883b5c3d7118c923fdf4b9598a5a4b348c79234c32da43ef813af8a194e66f650a6bc051d716a73841ebf8e3343e86641d3b544535cf786c9336faec5 4260918 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-gsm.tar.gz
+ 98afe8902aafdd879a98a52de25ec61ccf4c47bd2d44b73167b4fa62996f17c6c0392e0a4208336bf9eaca1d2433f8620b1bfb4da7ccd91b804a5209672c914b 17916159 tlania-sounds-es-mx_24.0.0+1.0.0.orig-extra-ulaw.tar.gz
+ d3d60eb5579c28616e042be3ac3fdf3ee868e1a6c59af808e7b35b0d867b41aac6566aaabe3bb92aaedfa86cd0ffe4f861650a35a554f1081d888e53ba5cf046 2573062 tlania-sounds-es-mx_24.0.0+1.0.0.orig.tar.gz
+Homepage: https://github.com/tlaniapbx/tlania-sounds-es-mx
+Package-List:
+ tlania-asterisk-sounds-core-es deb comm optional arch=all
+ tlania-asterisk-sounds-extra-es deb comm optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-sounds-es-mx
+Vcs-Git: https://github.com/tlaniapbx/tlania-sounds-es-mx.git -b debian13
+
+Package: tlania-storage
+Binary: tlania-storage
+Version: 4.0.0.10
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-storage
+Files:
+ 524fc2f060bde5ac8b6392f6a57eb406 763 tlania-storage_4.0.0.10.dsc
+ 67a8e9592a3faaad46c0ce5123c8b682 162836 tlania-storage_4.0.0.10.tar.xz
+Checksums-Sha1:
+ 6aa9cf4663fc99ccce06537d246948634e078253 763 tlania-storage_4.0.0.10.dsc
+ c9b6427db15861cf0e9178fe89f2c446e159b20a 162836 tlania-storage_4.0.0.10.tar.xz
+Checksums-Sha256:
+ 022c0b339a6573fb0521c3e853326a0235bf3190599545b0ee7b8bacfedf2668 763 tlania-storage_4.0.0.10.dsc
+ 4ce55a547325cf3208e00d1ab505750b555f31a75e83a2380881f61fa35d5740 162836 tlania-storage_4.0.0.10.tar.xz
+Checksums-Sha512:
+ 495031c48816baea582c8a62ebfd58b1823863285283c090fa47dfd968efe46586e0b097b46de8f52f2c4ef7541424f0165f5543f53db3a62c293b172f6dea75 763 tlania-storage_4.0.0.10.dsc
+ 7ce29d7deb09d129d5c740afd967fecaed746ed57f085cc79554d20f26d7b53e03e2ae8df9803099f5791f80c8fde4d49757e7f89b575921c403328a9c178c94 162836 tlania-storage_4.0.0.10.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-storage
+Package-List:
+ tlania-storage deb admin optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-storage
+Vcs-Git: https://github.com/tlaniapbx/tlania-storage.git -b debian13
+
+Package: tlania-system
+Binary: tlania-system
+Version: 5.0.0.46
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlania-system
+Files:
+ 49f16be9eac394da9c53b5fa7ac6cc54 757 tlania-system_5.0.0.46.dsc
+ ecea0c62235f14e3ec8878cdcc834ff4 6646268 tlania-system_5.0.0.46.tar.xz
+Checksums-Sha1:
+ d3e588d785cb29cddf0713ab9ec5d36a136d4577 757 tlania-system_5.0.0.46.dsc
+ 65b0cfcb992a6e36b58639eb5be52f265f1ba6cb 6646268 tlania-system_5.0.0.46.tar.xz
+Checksums-Sha256:
+ bca75fadb77ded1e177e0cbfd17e9336651cd429bb7d6fac0f5e60ba94123370 757 tlania-system_5.0.0.46.dsc
+ c4989ca04071864a54ba20e7de19cdac74c0b00e5b405c84e95ffc00a5ab6abb 6646268 tlania-system_5.0.0.46.tar.xz
+Checksums-Sha512:
+ 48d93949d6b9471cd016488a35e972e63ba1ba4d7c6c1826a396f304aa45eb55bc1fc29ef8fca23657430855f4d44a34ca4f6c429719a8f4948c66f7298061cc 757 tlania-system_5.0.0.46.dsc
+ 640f07c941f5497d6b2753bb5186489e762dba3a7b415d645c57df58b36008e1cd2c1b0c208b9d8f861ad41c134e1b0c644ab3f37866c0074645f785ec02d83c 6646268 tlania-system_5.0.0.46.tar.xz
+Homepage: https://github.com/tlaniapbx/tlania-system
+Package-List:
+ tlania-system deb admin optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlania-system
+Vcs-Git: https://github.com/tlaniapbx/tlania-system.git -b debian13
+
+Package: tlaniapbx
+Binary: tlaniapbx
+Version: 2.12.0.48
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Architecture: all
+Standards-Version: 4.7.2
+Format: 3.0 (native)
+Directory: pool/main/t/tlaniapbx
+Files:
+ ec5f309fa94e5c25091ff15a63c93afa 727 tlaniapbx_2.12.0.48.dsc
+ f0d71792a3b25804e3088165238c9b1c 22822444 tlaniapbx_2.12.0.48.tar.xz
+Checksums-Sha1:
+ 6e6c03099ce467ed5c1f0706470b025374633964 727 tlaniapbx_2.12.0.48.dsc
+ 85ddbbc8af5725e33c446369956d1020681bb1d4 22822444 tlaniapbx_2.12.0.48.tar.xz
+Checksums-Sha256:
+ fb0968c2a8ee69b4f7fef89de4462755eb937ead321df40dd698add42ed23d33 727 tlaniapbx_2.12.0.48.dsc
+ b4596b711a295b37899fe558d085a6616cc3a4bb084c6a9891b4a3bd29dee255 22822444 tlaniapbx_2.12.0.48.tar.xz
+Checksums-Sha512:
+ b239022f6ae6faa026cd4157da9ba1b338c30d4b41d017fcb4a4ac4d11c325d3a2517324c52317428a78892ec9e1d2eed233f40868555f7672afee84f724f695 727 tlaniapbx_2.12.0.48.dsc
+ 93051b8ee57e875c444800b7212a879069075dc14d95bd55f0cccabd97bd26a85db1ee143da0c138c7caaed080f6cda07bae6e4c9e4ddab37054548c1b65eb22 22822444 tlaniapbx_2.12.0.48.tar.xz
+Homepage: https://github.com/tlaniapbx/tlaniaPBX
+Package-List:
+ tlaniapbx deb comm optional arch=all
+Vcs-Browser: https://github.com/tlaniapbx/tlaniaPBX
+Vcs-Git: https://github.com/tlaniapbx/tlaniaPBX.git -b debian13
+

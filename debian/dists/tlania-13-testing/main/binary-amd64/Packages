@@ -1,0 +1,926 @@
+Package: tlania
+Priority: optional
+Section: metapackages
+Installed-Size: 10
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Source: tlania-release
+Version: 0.1.0~alpha3
+Depends: tlania-release (= 0.1.0~alpha3), tlania-branding (= 0.1.0~alpha3), tlania-archive-keyring, tlania-asterisk, tlania-framework, tlania-framework-themes-extra, tlania-firstboot, tlania-config-helpers, tlaniapbx, tlania-pbx, tlania-system, tlania-security, tlania-email-admin, tlania-reports, tlania-agenda, tlania-endpointconfig2, tlania-my-extension, tlania-extras, tlania-storage, tlania-geoip, tlania-packetbl, tlania-portknock, tlania-prosody-auth, tlania-control-panel, unattended-upgrades, needrestart
+Recommends: roundcube, spamassassin, certbot
+Filename: pool/main/t/tlania-release/tlania_0.1.0~alpha3_all.deb
+Size: 3604
+MD5sum: 54baecbf6e7dac05de1813fb44a1d62e
+SHA1: f5d901bc6541fb54b3258f774434882b09125b8d
+SHA256: 8f62cf8c00e7d6fa6a47d731e32b04f94a23136b1928dd6fd2b7d70e2f4e25cd
+SHA512: 70c79dc67c9f6f9ecd9d767461c43a0cc72f4ba44ce03ffef247bf4524a7c67dc3bfba05d9a30a04c999abf03548194fddca9953b3636df8cef99fcf1f3912ac
+Description: complete Tlania PBX distribution (metapackage)
+ Installs the complete Tlania PBX: Asterisk 24 LTS (tlania-asterisk), the
+ web framework, the PBX engine, every Tlania module and the update policy
+ tools (unattended-upgrades, needrestart). The DAHDI hardware drivers are
+ optional and not installed by this package.
+Homepage: https://github.com/tlaniapbx/tlania-distro
+
+Package: tlania-agenda
+Priority: optional
+Section: web
+Installed-Size: 2507
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.16
+Depends: php8.4-gd, php8.4-sqlite3, tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.30), tlaniapbx (>= 2.12.0.27)
+Recommends: flite, php8.4-curl, php8.4-mbstring, php8.4-soap, postfix
+Filename: pool/main/t/tlania-agenda/tlania-agenda_5.0.0.16_all.deb
+Size: 1804408
+MD5sum: 933b8238989a75ae6db133bfebe0425f
+SHA1: 48edcd8e79c7af75137d1ed73df304eb4310073a
+SHA256: bbafd16ef2550de884264876b0c56994801e93f029356889a66929fa768a1a47
+SHA512: 7c6451202bf2f62e0969055883b21738d22d9db8384011f079d74d2e753eea2df16a8c54109d86fc0c563f23fc0d69c21acd33c9d933af9041a0f684e293034f
+Description: agenda module of the Tlania web interface
+ Adds the Agenda menu to the Tlania web interface: an address book
+ (external and internal contacts, click to call and transfer, CSV import
+ and export, a MicroSIP directory) and a calendar (events with e-mail
+ notices and reminder calls read by text to speech). Both modules have
+ SOAP and REST interfaces.
+ .
+ The contacts and events are kept in address_book.db and calendar.db and
+ the contact pictures in /var/www/address_book_images; remove keeps them,
+ purge drops the databases and leaves the pictures.
+Homepage: https://github.com/tlaniapbx/tlania-agenda
+
+Package: tlania-archive-keyring
+Priority: optional
+Section: misc
+Installed-Size: 14
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Source: tlania-release
+Version: 0.1.0~alpha3
+Filename: pool/main/t/tlania-release/tlania-archive-keyring_0.1.0~alpha3_all.deb
+Size: 6308
+MD5sum: 87745eab070a30f34f71afb1ca3a4a24
+SHA1: aa50cdcfe958e33e54a7927e2c8dbb6fffab362c
+SHA256: cf663a3e54e89095438da8b4ebb17687a90e380f020b9bdbe5e15cd2aa5221e4
+SHA512: 32b9701fc0f530fd0988e01ab31c1fdb76f7cd6e3be270e52e45dc4f3a6ec73776b0e8d97c25eb6d065a817e2fe8d7392cde364ec62fb82315cd7e58b6c56282
+Description: Tlania archive signing key
+ The public OpenPGP certificate that signs the metadata of the Tlania
+ package repository, installed as
+ /usr/share/keyrings/tlania-archive-keyring.pgp for the Signed-By field
+ of the Tlania APT source. It is not trusted for any other repository.
+Homepage: https://github.com/tlaniapbx/tlania-distro
+Multi-Arch: foreign
+
+Package: tlania-asterisk
+Priority: optional
+Section: comm
+Installed-Size: 20318
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Version: 24.0.0-11
+Replaces: asterisk
+Provides: asterisk (= 24.0.0-11)
+Depends: systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libcurl4t64 (>= 7.16.2), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libldap2 (>= 2.6.2), libspandsp2t64 (>= 0.0.6~pre18), libsqlite3-0 (>= 3.20.0), libsrtp2-1 (>= 2.0.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 4.1.1), liburiparser1 (>= 0.6.0), libuuid1 (>= 2.16), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), zlib1g (>= 1:1.1.4)
+Recommends: logrotate, tlania-asterisk-moh, tlania-asterisk-odbc, tlania-asterisk-sounds-core-en, tlania-asterisk-sounds-core-es
+Suggests: python3, tlania-asterisk-dahdi
+Conflicts: asterisk
+Filename: pool/main/t/tlania-asterisk/tlania-asterisk_24.0.0-11_amd64.deb
+Size: 4579588
+MD5sum: 3fa08b0a53ebeaa0c168369f68b7d4b6
+SHA1: e827d7290d9f9b0ee47d686f3f1b784ca7f4e966
+SHA256: 1619b0b7cb7e6dea4c54f31fe1262c5629a1b2773f350e9c23019a6e03d4c7a1
+SHA512: bda7856fda05fe91e7900042efb090c4de6fdba761a12810b826203bb4af65e27808ab318e6a0e5d865e49ce3a29bfd1d134c1e49e2e78c2257a726958b5bf99
+Description: Asterisk 24 LTS PBX for Tlania
+ Asterisk is an open source PBX and telephony toolkit. This package is the
+ Asterisk 24 LTS build of the Tlania distribution: the core and the modules of
+ the Tlania reference server (PJSIP with bundled pjproject, IAX2, ConfBridge,
+ MixMonitor, fax over spandsp), the asterisk.service unit, the asterisk system
+ user and the logrotate policy. ODBC and DAHDI modules are in
+ tlania-asterisk-odbc and tlania-asterisk-dahdi.
+ .
+ Built for the x86-64 baseline (no CPU-specific tuning), so it runs on every
+ amd64 machine Debian supports. A package upgrade never stops or restarts a
+ running Asterisk; it leaves /run/asterisk/restart-pending instead.
+Homepage: https://www.asterisk.org/
+
+Package: tlania-asterisk-dahdi
+Priority: optional
+Section: comm
+Installed-Size: 657
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Source: tlania-asterisk
+Version: 24.0.0-11
+Depends: tlania-asterisk (= 24.0.0-11), libc6 (>= 2.38), libpri1.4 (>= 1.4.15), libtonezone2.0 (>= 1:2.2.1.1)
+Suggests: dahdi-dkms
+Filename: pool/main/t/tlania-asterisk/tlania-asterisk-dahdi_24.0.0-11_amd64.deb
+Size: 241440
+MD5sum: b23e8e94f4a85fd569aeb620c072001d
+SHA1: 9ae8128099f71bf17617885add6e06e3ef53ebb8
+SHA256: 9fe39dce1adddde81f582550bef9a6d8ad0c09ad7287f7091f23a24485067f4f
+SHA512: aa39e7663748622e7f0da38032aee870ed997ac89eac73459fd3f87e548b7dbd565a0668e4d84f91d95fffec8196ea938b29b1115fec05b2fe2f6ea6a1ef2774
+Description: Asterisk 24 LTS PBX for Tlania - DAHDI modules (experimental)
+ The DAHDI modules of Asterisk: chan_dahdi (analog and PRI cards), codec_dahdi,
+ res_timing_dahdi and app_flash, and the span_config.d hook of the DAHDI tools.
+ Optional and experimental in Tlania: they need
+ the DAHDI kernel drivers, which are not part of this package.
+Homepage: https://www.asterisk.org/
+
+Package: tlania-asterisk-dahdi-dbgsym
+Priority: optional
+Section: debug
+Installed-Size: 592
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Source: tlania-asterisk
+Version: 24.0.0-11
+Depends: tlania-asterisk-dahdi (= 24.0.0-11)
+Filename: pool/main/t/tlania-asterisk/tlania-asterisk-dahdi-dbgsym_24.0.0-11_amd64.deb
+Size: 520312
+MD5sum: 6859f5074ce1ccbe76feb8beb7c37ebb
+SHA1: 992d16bd3faebfd76732996483d22425732ba7bb
+SHA256: 3a2f32f9ec5657f85c835849f23ecaa6365b672c684ef47268c9af625e7df848
+SHA512: 2e3fd5f26f39a6c36e151d95ed822ad2c67106462db0c7e71a6b9f11f8f3403ed131281f7810d166698c0806dd57be05d1e73986cbac349d59d5d87a8fde8458
+Description: debug symbols for tlania-asterisk-dahdi
+Auto-Built-Package: debug-symbols
+Build-Ids: 056db6d7a73fa25aff98db9a2ca721814be0c42e 05bebc1fae9337aafece381ccd1dbd3bab9496b7 5ba5cfc8f0ef54a051de47bc151e057a14d028c0 7bc9645d55a5ae9e9672d0d0e562654a4ec0bc92
+
+Package: tlania-asterisk-dbgsym
+Priority: optional
+Section: debug
+Installed-Size: 17733
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Source: tlania-asterisk
+Version: 24.0.0-11
+Depends: tlania-asterisk (= 24.0.0-11)
+Filename: pool/main/t/tlania-asterisk/tlania-asterisk-dbgsym_24.0.0-11_amd64.deb
+Size: 13944844
+MD5sum: 9569a3f15ac0a529d748ca07b08d740b
+SHA1: 5032006ac5f4ad22292cb6418e67eb486033637d
+SHA256: b932cd23a9379fbb756dafa2167a85d2884af77a77b542f20f4f803e887efccf
+SHA512: a6cf9b46578df6171dcd1236b5233bcf709654dc7a512f3dd78c04df2e3e18037820573a062dd8fbe89052e10f7bc4e30a2d8d440c2ae85ca2d78398465dcd35
+Description: debug symbols for tlania-asterisk
+Auto-Built-Package: debug-symbols
+Build-Ids: 0035237a15635d4d4780a49596755e1d5e7a9f37 03e1531fcf74b6fbe1935321765b7b4ec4063a2a 0483b32707661547ddfafdc2fbace3c78b667fa6 04e267d65383f6b285040784c98f2117abb575f9 05ee24b471df733f16b5ae8a2379f68fdcd79628 05fa1e760825cdce1ac671c888d8cde8b475c05d 080a922c3dc84c5d406713868cae7ef571549a50 0819b5ffce48d6f31a490251fc98ec76dc631695 0820e4fd198d263e14d958ac2358b77fd03e81cb 08970dfbfa974d8bf8b0398ddf12a466ff12292e 0b324fc568b493f09986d67b8a751e501685156e 0d9ff2ee695c9ada825da6e2bc3480f8175fa905 0f26ee10c5cae440d885bdcdb36bce1ed6ef029c 10ddaa52f6300fa59771d8c564590f6e26e28c76 11793eeaa7ea3089dc9d1d1352f8ad52c773cef4 11d7315bf70252b03eb221a353d8c66127dfb093 11e899ac9bda4ca984097742659f5790173db810 1228f5e8d6616b6f592fa83f94e909011c7ebcc4 127203ef26a12f4b50780cf0ba59e30a4bffa615 128a436d1b1f03716ed6cc59add4a0fbb93222b9 158f437d84b7047dd51c2d27ae9642ef85835fe8 1732ffda6fde11372f1e3573ce191d8d82eb6aa4 1779f78911179df8941d452eccb20b2b827f5dad 18bebdf573b263a51d406db80700d3aa9f059a1d 1a51e85793bab483eee64371b500e2efafedda96 1b49681c6fe3ff085321f1e398b5e29c4eec8531 1b5f319c7969125b09cc32d4ad1e6168832a70ec 1c64d268eead46eaa42de1a11b64df234ccdb058 1d746a072b61ed2002ea596f6cc40f41fad3de87 1db2c6f9d7e62c3cd67b9a12e307462cbac446cd 20be1463ad48c13c162347b77c709f81acda04e0 20e7367ba931aaeaa97eff89eb8f1bd36d3d98a6 2112fef09007241579d250701a0386bddc8b1cc8 226fd7a6e9c34d4e0101b89ad1c2abf41f4e58d1 22d113dcfdb082cb3fabf3031c77306ce2d79b54 23203226df2b675c162f16c77068e85fc39c802d 24b962978463fdd47ef5f902f9f0c90a22394544 2525d17a19c5415f2fb09d0989cfd9a4d8f1233f 2526335844912ecd6bdf4f0d4d25d447783a484e 257841ddc51c0b90c25e1ab09652959d8f31a2f1 266911b28571f7a10b14c3d77b7c645cdef19d4c 26d7faf11cc9ab3d693a0aa2f75ba7c6e4802fdf 272b02169d74829ef0216404c2392b076019b9f1 27f0c56d3bec4c906b39593699750b0df9e2070c 282144e9cf455b39a0f639df03c555b433c6a255 2b92fc026f21a34bea32e351b08bed6571ff189a 2bfb5604c7f9f862b6db144bfbbea2d109137495 2c0d930b309ae54c937c1eaf071ff8d5e586c543 2c46c17197f26eaa69d83d7aed46d19a4e6abaed 2d98d0f7e350a349635cb5bf06b2e2e3e6d8f243 2da4f9bfd40c9f739322a249d4cf0027b23a7a2d 2e7e8cecfecb08eaa5ee72c4fec228c4b79b3f30 2ebae5f1d46a6fe5300c97dc84f57d25f19d8f5d 2f10b0984c0a8c4e4bc94a672ed7644ab5393219 2fb12a16a1478d8dc76883c2096abc82eb17034e 3050423611be0e8c95c92ef2fa4f28af2f2d75b4 30f633350d7ed30d47f87d6d2b3a5720f1b64a23 31f39150d5e4d07013297da44ba69f6c0f912895 361f33d8307596ec88e56ad41b7d95e44c0c7bf5 36ac76cfc61c9175d1897f3c5c27b4843158fde2 37393f37e751b3a8097f2574aba1a74007450496 3806e4a03de00a7c05569be1a6d3f635ccad0b26 3985fc9a67ee6f1e53d15c409d5e96cc2f8ff62b 3aa42cc0226f677e93241f402196948d9aad49ad 3b0b761bcf0d3ed846fac9e7d70dd14489b7e51e 3b8f92e2da8dca4af1a320595c16c33d846a7d14 3bc09bb139fab9986cca8332d6e6b718f31316ad 3c56dc94de672dfc51464f29f9fab7ef80e1fe63 3d04a446d73e0a1a182b64275d429ac06b8624b2 3d1eb85517e7fc5eac569b57c3c8d7911151039a 3d71744d64fc244089f8219d8f623f52612fb045 3e8628f433c846e683e75dad2f58695026833394 3fe285cc0fae4460bc04791c42064189ab938950 4188f27ffe7d562f796354cc8514fdd60ab43d79 41c428dc15f5bab697df672e389c89e23ea8f6f2 4366955013af78e8243394a69f183253d8814298 438e1c2fddf9fbff44af07f76b0349f7f7ee49cd 4472ef3016c1e60831ab57362e937292ab6235a0 47bec34b9256993fba050efd808e590139331086 47ff1b6d78d0f370963bda6c146f44f943364838 497f4b00fdd5d6a51cf4854571ab4894280ed217 499ff44a19f69c536c2e9853f181f5319146c075 4a359efe635008afe917eb099dd213423df151a1 4a5b57124c5e18f2ef465cbe8e625cc352bdd26b 4b7e239327842f4ad12b93e246c32d8c7f7aeb99 4b8bba45f37ac7ccc911c07d33cbd4d54a5c1a9e 4c51ccfe40707ab3f78bc7983c97e4d8804ea719 4d718047f228b90454f7bb4c37865f279d5aa341 4ef71db02758da191ad6981b5acfcff6766ec7a9 5101e2f30666e59af4366e576d2ecee7824efdac 532e5640ac68c53a6a24d2434535aea22af2a580 550d1edc32af299eb3bdc4dbcda775972bc7ae96 560c2b70cacf584db9bead883ae607a9ddb1a8d8 56b5a044411d6c155220daf51dca696a4bd5b13e 5746e7fa19d31c3ba5de5c748b4eba89732c1a0e 57a88c5825f03f432cb9518ee2832af0f18593cb 57f931c65d4eda79131f05db4d0a3b974caa67e8 585d956289e66ce44b6a54acad9b1ef80994b349 585ddf1ea8228fdb567166a5d47ce1842c5da9fc 58d2ddbff9fc910d54747660efb535f802dfb808 5b411422e503ed46e3677021c18916b6de4bc67c 5bd55da535d84a84f36a46a5913bf4ecf26ed685 5cbe08d39b22af997eadd377bb1182485bbbb883 5e6f8682ab3795a05f183089a95161deeae29807 60a9ac1ed18ae94a5583c6a33903eddea7bf5a40 60aacfe695fb24c8e683473484e65fdc39a5b17c 61ddbe0b76c901af1b9734f530c3b8ef7ec1fefb 629752ef74b8fc1297802b246a137340a1d4d873 652367d620e938163cd1e0de8cab2c6c001dc3b5 6749d826e766c362f3b880b0f37f7aec9fef5a18 676d88dca4aa7ae62df95afed5893c3a691c8650 6a4b2e653dd196c3d6efd99dcce263813d2f134c 6ac12f55dcbab5e9754afd10c129f9fa844df360 6b08116d15febcd47bb1c3d07d8b0a428c4b999a 6c67c3268264f776a8a4fcad733aacb7e5d6b6f7 6cd4d629593e3d4705cbf3cdc53829e5198a64a4 6d1fc877bd524c2dbae8ebd44134a020d8040e9a 6dc891cb1b12b7e761b7a1230e359555a5b7bcb6 6e0866fabddb1745d71680e1ec0bc47ad3e28719 6fe69628998f1fe04b7b9c88652763c838e38b7f 70b1d02a7780cdb6ad84a9fc6c0b939baa285d39 70fd857809cddf49f003c4bc964e25a75b06d25f 710955cfb61e77f319bc31501cb1cf170a0b7551 717059ebd38f3ad6c2ccf7c1d56ebcf896bb76dd 71a64267ad2390350ea951311fd109fe7b2648dc 72598a6e209135a47950beb022afde5812b175dd 72bde93463783569320ba0d92fa02ec10fc3a9f3 72d976c7df23373e9fc8decc9054b5c5488c0f3b 733245072401975341b2c555f668ac6f92c4c0d3 74948e36b560611946f8a3339f22bd9408d53c1d 74f1973ee2e3d4c66db99d91d312f347d35bb370 750080b32be30ff6790ecdfd6c7c6761cb5fa887 7684e633b3586dc589b037a8e24f50cb12c4c4ba 76a064e596dab75be4c15dda9a5b1532523751b2 7756328d064ea32a67ebb6034eaad20ff33511b9 790ace5001686981033da0a66e40e690bbc3e070 7919cc6e7134a5d0a1ca3d5b94006eb8636590e7 795f81f335b856d497dc2437a799ab4560cc178a 7a533fde2c9358eea2faa5f3be29b92cc2148e5e 7b14f1f1410d1853acc6e65078a1627deb43c224 7c07a14cc3e81b59b5c963996e461b3ba93fcfe4 7c07e4a52894f55eb24fe0f73293668a51c71712 81077128a3703faffc6d9b44dc6cc07d95f92d93 81270a49da2679c05dfca19e90f97d16e95917a1 814d616bbc8fbc9a279ff785464dffd239fcc625 84a65ef413e0ab0dc2302a56d66e0030462801ed 850606e4d09ebb6d71030a6c7c4bd2702004aefc 85aa27e12c9cfeff1934b61f6cbd05fd1b5acabc 86025149a04114cb1a167baa82f6ef12f7024b47 87ca00268685bedeff80471ce93bfcd2521d3f7d 886e1b1da387c581becdeba4e8535a232a7a0151 89e44e1490ca836b57c6c5e5e0d801ffdddac990 8b7b31328769fe37f56fb4b4eae8805ff4ee4003 8bd3ae8323ba6a8e0ee9a13055758d3759c7ffd0 8bf90ca9f5fbf17d70908813522c06032c17fc5e 8ce01911dd436a9a8dbdeb5c9fcedccf83b86cdc 8d97eaa2b7c693d0cafe65b555f9a355df5b448a 90358d726d0d37f5b9cb1b2cf66085640b26bab5 9041b8708407abb8c482ba0e3b84189b918e1152 904c0bc56b49f972b62d19b52a43b0db65d159b3 92dbcce1f250fc99cedd2ec382af6505484a53bd 936ea532f2d3f543a49a8d045bb963a8001389dc 94c77392e75a58df134a25bc5f7701cd7ebbbc82 94fe942e54028b99031a6110f9c0c5b264385a33 95cb50e82c8d94136fdc1aa7dd257853aed2f565 95f017b81b8016a933f0bd1743ff8d400b2d1bb0 969949a1b6385d8635e5ce657049bc3cdf20b309 96cc92d43df8bfc8c4bda212829f93aeeb72ddce 9af72ae12c111ae8ebfc411645554333619cef51 9c5286d27b8d5cd673c1feb425d91cb3b23d817e 9ccda4dd2137897b28f83652deccb835c4708a66 9d3fc28484e8992adb4894d5990deaf1e4bb39f5 9e37107e40b2d644ebae28293e08b9ace5c039d1 9e72468550668cf602bccfc832e3308bb5da0056 9e8cbaba0c108c341d3ed4f10281ef5394893eb1 9f2a00c4cec570be5c5dd4a3a8265c7e5054071a 9f2b70e7426afa630893e05558306e844d73027a a0f8ed980367b265b73ff78ae49377b9a3c295d9 a13a2eebc04e6199a4d65be325bab7320b33c4d6 a179e9002364a9e605d5c0c1126f2e0ac641e47f a1b8be46a63f14a85f6392c060fbdda207e42755 a235b1deefcda5be2ac42ac4b92ea04c2b89a41b a2830c50c1ed7b78c7d042ae6518364d95ec6d3b a29cf6eba315fce14b3e2775d5da46bb8418701b a488a85ca0c72be84a1e5b2da92b143435300fb4 a4f58f23b735661edbcd5ab3dac4365cf0134bec a5b20e5fc81b2c02025b8429e8b4e74319c8d403 a6a899b144b678bce0f0d874312c5a170fcdfac9 a7cb8fb8bbeed376a6d1c00a11ede30ba9226834 a8c0a7462f09c5f83e39bfea28817c98e478e892 a8d066dc2dbcc0f1d3ce712883be5c847d9f83fb ab4d97cf890af84fa0e4d89064e8bce95e358164 ab966c8e2dca6558dd2ca8bb96888ec4a75e3c3c ac49567bfd09ee265e21872256d06349991848e1 ac91706154e9ae6074a13171eef296651aa7596e aca77a90b75cd35d86a4b9553f9a7ea4d6d93141 acdb312249f50109c03e003853f951c9e120c761 ace19f24a382ece088eed1472327c8aaa65767da adfdca45f3d0b11eb633e14d45e6cdec6a344fe0 af214f1732e95bc1bad9b65ac231e21029c9d6c3 b09283933a1edabb97b2e1961f7a0eb50890d382 b0b599724dc6c48315506f42dff6970f90964925 b100fdf97161aceb617631a0d96ea92758bb438b b188289afa6bbbde5b7a470bdc91b18ca00587f1 b19cfb05b08fff1e3dd47291d4d3d444c8e96719 b1ce92325440f64e6f3abca78d2bfebd081dc2b1 b3e6a09400ff45cb30e1bd9d91e10c62d069d60b b46d3e6d49a4f530bd94fe01b9ea81d1e3b14f7f b4882a4762462de3f5cd8aa6b9db6df3d0b67934 b51d22ac15a24ebe535ad4f87d36f2708f2d7e57 b5382c8d1b87fffdbf8e0baccf061e88634b8ae9 b790fe807ec3bd3244f70ef4c8a9d2991ff475cd b9f31aaffad49a38fddd2342e481ae584fb00cfe baac4c13be7f0c2f2fb64f29e5123ed2d92a3e16 bb6ed9ea2365b99576650bd3462b2782aa3298f9 bbc0bff46ece593abcacbfa5021b39ba7144d7b4 bc6a399e17fcc1bb6f9ccd8c202caeb49dc124d8 bc6dcfc78832147b6269c47b2f4551a8504faae3 bdd25787b7285fb8221dcccec1570773c46ee312 bebd71b5136c0395f3984c11ce32de8de3df4e3d c0b04b2c58593b267ee7c6a5e0229aa6751953a9 c10df630f80081862f57c6e8df0243c474b8373b c12fa8b43ad564f4cda8f68df36e1df76db785fb c1dc231b9ce2c145c02924a6146650a14c029385 c1e5c06a1affc269ffc4a8ad0f1ccecc0fcccb2b c1e84310af3c45858a7e9644be4ab6cb5b316059 c206b52558d7c2665760acc0af2889ccef098684 c25a1772b50acfc22bf8c5d06323978fb81ec469 c28ff2a28e9a808db88df4ee4ca05f748242958d c33a0b6273d66649d18498dc32c6ee86d538e021 c39eb52f552aaa358a668a47b34f51260cabd1c1 c3c7ba61f9bcf6be136b0e37c39058b10a0fc4ec c3fbd611d63b8eb17720d531cbcac608f15d96e8 c48697aa8f89dfb211188ce577fa671bc5a79854 c53c5cb7b199e980fb604b08322a0f904980497b c5425e1f4c51210127170501bdc7bda3b91a3baa c62164ad74c0f6c041a41da0d4ede8433de0567d c71e1d3bfc34d7ff5d0f90838f090900163b592e c7c1fbca070f01467830cf6630315dc5c7947378 c85f2f1268eb995cfc70ded9cced407f2bef713b c8b732ecb313b4325fb00cf3ebfaec1652d6c71f ca4638f2b94111c660d3029ab7a55417e5249f1f ca8d66c176a54c581b09575e4569d5ebae19bfdf cad2b5e338d93f123cc30eb0f395884613eaa984 cb2cd0acc60652b6d2b55063ebd54a30648b60b6 ccbe6908fa8bdc7a97835357642861e3d1a88cb1 cd91a34b2cfbb1c49d737bd0f37e56ada84a959d ceaf1935f2d1ff0bd63745cc1fd34e9edbcefb61 cfe128b207e0a18a0ed1979059a60df359918a24 d03d375ff2e0248e01b9a5d21e67bbe803fbc330 d040bedc3dac77e60904b302e0e50f08a6402f44 d061149dcd2f5514dfb0fc3af4e312f6da5b82aa d16d4da030504ed651d4f621410d9ccb83fdd1e9 d2d2569bdef687bdc80586bc3fdea50b42b1bcd5 d3115b9ded27a4d4cf7b7138e32ee8f796b3eb8c d4d6d16c608cecfb233a17bcc47f1a263f24e3fc d594cd8b5d4b50f8535a7892f6a73c8a042286fa d634156e06256ed61209d6d9e8e4dd056612ba0f d645e5df0891aec17dfe2a40baca220676106a8d d72cd75e2b3f2a436074b9946ec85e2638125f4a d7527b6ad10608f1240146bd62a876308531b6ec d7809b61336a4063bb21988fe9dbaca872aab8c8 d78b6e4a74ee08765bbc7f14cef707dac849259a d7fae078d93f8696e3323aaee9f0fc5a446f8ada d80ea7df8c7cbc8b5007b3d3a84cffc5da624992 d88f796a01b881c0e74c6466bd65672c1b84b9c6 d8e81e0a613a272f07ae769059da39cccee0f9f2 d902a61d76e65b036a620499fa358603e59b6be1 d975504f1f29cece9f465cc018f1502fd6136a9d da3511734290b3b1e13bf480478fdf242e045928 da825c750a2af3243022ed5ebf9face94d3108ec da95c436c6918ed4320d483b28d1bc4a944f19ff dc1440a0b88c7fe8fd509076af28a94479362ca9 dfb30e9781ba219042a4e6e02265241eb6e0a612 dfcd38b1e32dccada86c437de3e1b90b3d4af752 e160c5614d728ab66ddb34d7a690a92a5ba27440 e1a2da8481c2d846fc99dffccf8b9a0c971f0e14 e230012ed95fdba5ceaf97f5f51a1208762b4d26 e36084e8c992917e9a4fa0e3178d13ab5611e69e e5d7e2fe743a92766632764fe0d83c2b9aa15495 e6b21f862f66a608a4c81dc2a867dbc39622ff43 e73408d30d8422801416b3b74a9625cba75e6453 e79d41b91483e619732a3f8ac93a205f143e7470 e7e2c92686668b7f1119bf2d06f40aba6c348344 e7e32dd876362155e48198bb127cd6d00cba6136 e9c23680d6ec33c95187314268ae809f3f59759e e9f6f832be75300f660c73dd3076a6cff5b3ecba ea45236ac1de129eb4347e67cfd1f95fffa44af3 eaa0d5135352c83f83f9e72f6782559e4c8a35d4 eb05197de6d45b82c41ec0cf8b80c51968b0536a ebd473897f9891f9fc3288d12cabaa059394ce35 ec742b7694ae3138d6c1f59256aa3180dba8d661 ecf987064a3df3fcc69eca2008838e593185e5a8 ef9e22dd67493ab502b11f85ad511844cf0554c2 f10b56f4823f3d7a67034490e0b8a0c3f769106f f2a1e4f9a511b04259e8d5825dc9a8abb1aca189 f3ac8cd051136d7e16763fef37f786ce3a5830d0 f8c9735b701e59625d8150bf11977730e7b21252 f90860d9162825e5b46a52b1fade616450c79393 f96ac173e72a068823b37cd6e6a8d5a97596594c fa21680921eeea0b955a9a934188a37773a83c70 fa7731cd45a3aa8cdc4d265c0e67fbc2e69f7072 faa96f83001a5b3a7d277513fe7b9ef4dd7c881f fae988b9dc79553d278b418b0ab8cddf0192523a fb1d7baa2c147a948c0cd21abf93aec1bad066ed fba9a630d104fbc0563f3b5b287f71074e0700d8 fc67265d629263bfe762002c75d46b2eaec9ec66 fc8e61bf279e2777b59ecbe5b9081054f0bff713 fd02082c99cbaf936359290c2c79f5470eae99c4 fdc816d7954a820b07596a2877acefd633108a42 fdc8e5ccc016836fda0f70b5b75ca9224ddbdb0c fe15bf4d7a507ecb6f0bd12191332843806d32eb fe23bc0fa173624e182f9427e76383828e538b95 fe79bfb548b490eb430850e6eb98b4691623b977 feaf1131ad037b2089f3fff65169045d9ac66bba ff61c770de2635880b94c03f5b780d769d5cd0d5
+
+Package: tlania-asterisk-dev
+Priority: optional
+Section: devel
+Installed-Size: 3156
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Source: tlania-asterisk
+Version: 24.0.0-11
+Replaces: asterisk-dev
+Provides: asterisk-dev (= 24.0.0-11)
+Depends: tlania-asterisk (= 24.0.0-11)
+Conflicts: asterisk-dev
+Filename: pool/main/t/tlania-asterisk/tlania-asterisk-dev_24.0.0-11_amd64.deb
+Size: 534272
+MD5sum: 453ecf8b5a3eecf15a6cb2fe95436a09
+SHA1: 5189f82254fc22dbbc9d022c8842dc0faf17cacb
+SHA256: c82685441378dad7ad0cf3835a6fd44259e09945c4610d91bda418a1394f2fae
+SHA512: 80aab1f45053c4ff0f7984e4e8d6fe30c79d7e374bee87ef6287920630997d36352242bb0af6246ef68f6e00820e5bc6ea9821f9eb1781323bf25f0cc2ed0a54
+Description: Asterisk 24 LTS PBX for Tlania - development files
+ Header files and link names of the private Asterisk libraries, to build
+ external Asterisk modules against tlania-asterisk.
+Homepage: https://www.asterisk.org/
+
+Package: tlania-asterisk-moh
+Priority: optional
+Section: comm
+Installed-Size: 17354
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Source: tlania-asterisk
+Version: 24.0.0-11
+Provides: asterisk-moh-opsound-wav
+Depends: tlania-asterisk
+Filename: pool/main/t/tlania-asterisk/tlania-asterisk-moh_24.0.0-11_all.deb
+Size: 13983648
+MD5sum: b9d7df517b0cc322c265dcb1e716ae1e
+SHA1: 6e730e4a659bb94a749735d3bd1d0880f0b76586
+SHA256: 088fb3fb8ddb23188a4536ed3973f23cfad92318004db7101b06caa40c0bf116
+SHA512: 028d6ac71f11d62b3d94c829b8e423bb7f80acde657d3c833d9f8b3071c68b495196c030374bf6122e631a4a70d060424a64ca181e9deeb991ff25b90030c33a
+Description: Asterisk music on hold for Tlania - opsound.org, WAV format
+ Default music on hold of Asterisk (asterisk-moh-opsound-wav 2.03), the set
+ the Tlania reference server installs.
+Homepage: https://www.asterisk.org/
+
+Package: tlania-asterisk-odbc
+Priority: optional
+Section: comm
+Installed-Size: 320
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Source: tlania-asterisk
+Version: 24.0.0-11
+Depends: tlania-asterisk (= 24.0.0-11), libc6 (>= 2.38), libodbc2 (>= 2.3.1)
+Filename: pool/main/t/tlania-asterisk/tlania-asterisk-odbc_24.0.0-11_amd64.deb
+Size: 95796
+MD5sum: 9510736c4027a677e30bdb39a88d32b1
+SHA1: 035e33bac6b558dd4ec9f53286825251b20db8d1
+SHA256: a3d228a72226068114aea70b621fa141f386a4ceeb1e62f2381ddc58d7e68e3d
+SHA512: b206676065069f45f7abc94c123755cd4ffc1250b543cf767c2399a1bfba09ea05d2a94a559350c53db26fc880da8eeaec40cb1f4750e3a4e2af0a765f0de6ce
+Description: Asterisk 24 LTS PBX for Tlania - ODBC modules
+ The ODBC modules of Asterisk: res_odbc, res_odbc_transaction, res_config_odbc,
+ func_odbc, cdr_odbc, cdr_adaptive_odbc and cel_odbc (CDR and CEL to MariaDB
+ through unixODBC, realtime configuration).
+Homepage: https://www.asterisk.org/
+
+Package: tlania-asterisk-odbc-dbgsym
+Priority: optional
+Section: debug
+Installed-Size: 252
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Source: tlania-asterisk
+Version: 24.0.0-11
+Depends: tlania-asterisk-odbc (= 24.0.0-11)
+Filename: pool/main/t/tlania-asterisk/tlania-asterisk-odbc-dbgsym_24.0.0-11_amd64.deb
+Size: 184084
+MD5sum: daa13211f4b43416b64548dded5cf85e
+SHA1: 61f69af5ed0159c9347f8a5721cf93b938735262
+SHA256: 5e219f1ef027e8af411d8b33ba93b16aeeb091d7714e36bcd6ff9431a4dc6d91
+SHA512: 26ace608c7feab95fb5fb243586ba2f297fa4df5b79e7db167f6bd6426d8361f8ee912a67c897d0fd9146351bae9af3cd5194b74d710ac50b1474ca2661445d7
+Description: debug symbols for tlania-asterisk-odbc
+Auto-Built-Package: debug-symbols
+Build-Ids: 0013dbe6d34dbdc450f76b919bd1d367352a9b2c 4aaaab097b2b37bfa20cc4df4b8a87a2b4607e3f b75f1c965349c8f8ab8a2f7de7fdea40ffac55dc ce2c9883e74cd0d404a7146d598bba4bbe46137d d0c8166286e58c8d4ab6c8d25fbe310644467b0b d9a5129433f1dd764a53c6d0f7cfe59c01624d59 fb404bccf7c6a680f0e3b3deb9f1a257e90db583
+
+Package: tlania-asterisk-sounds-core-en
+Priority: optional
+Section: comm
+Installed-Size: 2852
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Source: tlania-asterisk
+Version: 24.0.0-11
+Provides: asterisk-sounds-core-en-gsm
+Depends: tlania-asterisk
+Filename: pool/main/t/tlania-asterisk/tlania-asterisk-sounds-core-en_24.0.0-11_all.deb
+Size: 2447360
+MD5sum: 8c6dfe2edc14b5ac0d928b40a3243db0
+SHA1: d82a86363037eb689367172e9195846a17af620d
+SHA256: 444c72cd404c2002ca6b1fc86c2ad6ce2a193b1216522ef35884b223f2df991c
+SHA512: 05d27b8e85f016df552f9873f973912ffe48525837461fe37c7421efa1c20fc8f3b0134879f05498004ae483d05bc2816a1d85d67e280cd607937b413c08a9b8
+Description: Asterisk core sounds for Tlania - English, GSM format
+ English core prompts of Asterisk (asterisk-core-sounds-en-gsm 1.6.1), the
+ set the Tlania reference server installs.
+Homepage: https://www.asterisk.org/
+
+Package: tlania-asterisk-sounds-core-es
+Priority: optional
+Section: comm
+Installed-Size: 40660
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Source: tlania-sounds-es-mx
+Version: 24.0.0+1.0.0-3
+Provides: asterisk-core-sounds-es, asterisk-core-sounds-es-g722, asterisk-core-sounds-es-gsm, asterisk-prompt-es, asterisk-prompt-es-mx, asterisk-sounds-core-es-gsm
+Depends: tlania-asterisk
+Recommends: tlania-asterisk-sounds-extra-es
+Filename: pool/main/t/tlania-sounds-es-mx/tlania-asterisk-sounds-core-es_24.0.0+1.0.0-3_all.deb
+Size: 30840632
+MD5sum: c57c7f3690b574e650fb0b4540b16d4c
+SHA1: 809d4fd69b1830ba0029057ddfaa922ec1e4ca44
+SHA256: b7d177ac867e4decd2d6214dca007446a1a32ddf84611680e21a325266a0db6d
+SHA512: 695dc0ed7ddd5476a3b49bf564de4705ad0b89bc1f9f98d5ab646e0214e59e16c75dbc75d5cb0b58e78ecf5cec449b819ffbe16423bac7c4534d3209dd25ef1a
+Description: Asterisk core sounds for Tlania - Spanish (Mexico), voice of Tania
+ Spanish (Mexico) core prompts of Asterisk 24 recorded with the voice of
+ Tania, the Tlania VTuber mascot (APBX voice set 1.0.0, 598 prompts), in the
+ GSM, G.711 u-law, G.711 a-law and G.722 formats. Spanish is the default
+ language of a new Tlania system; this set replaces the upstream Spanish core
+ sounds 1.6.1 shipped by tlania-asterisk up to 24.0.0-5.
+Homepage: https://github.com/tlaniapbx/tlania-sounds-es-mx
+
+Package: tlania-asterisk-sounds-extra-es
+Priority: optional
+Section: comm
+Installed-Size: 68185
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Source: tlania-sounds-es-mx
+Version: 24.0.0+1.0.0-3
+Replaces: tlania-asterisk-sounds-core-es (<< 24.0.0-6~)
+Provides: asterisk-extra-sounds-es, asterisk-extra-sounds-es-g722, asterisk-extra-sounds-es-gsm
+Depends: tlania-asterisk
+Breaks: tlania-asterisk-sounds-core-es (<< 24.0.0-6~)
+Filename: pool/main/t/tlania-sounds-es-mx/tlania-asterisk-sounds-extra-es_24.0.0+1.0.0-3_all.deb
+Size: 51357228
+MD5sum: 0c617f1d383acbb0e77b8886796ecd41
+SHA1: c80467f7855429f6c927a8f6106714280fae4864
+SHA256: 54fd509766eee25fa410cb4dd252081f1b29c754ebbdc9280f22f80675200dc1
+SHA512: a89a5d5bb35c231cf8044c967d4e5cdcf3120873add0e068ee0c494b21a46f6ae8dbc879cc6443b4367e5684f0bda02bae83107f14121f767f458d7864491bb8
+Description: Asterisk extra sounds for Tlania - Spanish (Mexico), voice of Tania
+ Spanish (Mexico) extra prompts of Asterisk 24 (IVR phrases, home automation,
+ weather and similar) recorded with the voice of Tania, the Tlania VTuber mascot
+ (APBX voice set 1.0.0, 1344 prompts), in the GSM, G.711 u-law, G.711 a-law
+ and G.722 formats. Upstream Asterisk publishes no Spanish extra set.
+Homepage: https://github.com/tlaniapbx/tlania-sounds-es-mx
+
+Package: tlania-branding
+Priority: optional
+Section: misc
+Installed-Size: 82
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Source: tlania-release
+Version: 0.1.0~alpha3
+Filename: pool/main/t/tlania-release/tlania-branding_0.1.0~alpha3_all.deb
+Size: 41444
+MD5sum: 99798897e69349c8a1346c887d7b7048
+SHA1: cac4d076df8ff57e94fc266edb934f3c2886efaa
+SHA256: 915f98517fa37c8f46c7072504b386486608a625fc366431e77191ad994f1263
+SHA512: fc7f719afe1288da32e9ab71f1e7cd81b1254161fb22547329e8f1bf14534c1120581e4983bde2eb60ae1b2ea688de7d774b5f06acfd5a90587543744234efa2
+Description: Tlania artwork
+ Logos and artwork used by the Tlania web interface, reports and e-mail
+ templates, in /usr/share/tlania/branding: the Tlania logo (SVG and PNG,
+ for dark and light backgrounds), the square symbol (SVG and PNG from 32
+ to 512 pixels), the loading indicator, the browser icon, the PDF report
+ logo and the e-mail template logo. It contains no logo of the operating
+ system nor of the projects Tlania derives from.
+Homepage: https://github.com/tlaniapbx/tlania-distro
+Multi-Arch: foreign
+
+Package: tlania-config-helpers
+Priority: optional
+Section: admin
+Installed-Size: 49
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.13
+Depends: default-mysql-client, dialog
+Filename: pool/main/t/tlania-config-helpers/tlania-config-helpers_5.0.0.13_all.deb
+Size: 14308
+MD5sum: 928081b1cca3d14b7a7d9e0517a5a6d6
+SHA1: b44f88e6a295ba54c7cfba1212d9dafbe986c560
+SHA256: 3f40b4bb375c3f7994ee4a793f0b48925d77960f7d90221a2cee64e9bb9db7c4
+SHA512: dae589e0a1bcd6066a33a024d051e4d9243c6411f0f72f5012d47f8ec26db99003cb1be0467820d62183ef6c17b7a50f31df9cb31868641c8a31eb337e75fc67
+Description: Helper scripts and platform layer for Tlania system configuration
+ Interactive dialog-based helpers shipped with the Tlania PBX
+ distribution: change the web GUI language and the SIP settings.
+ .
+ The package also ships the Tlania platform layer: one key=value data
+ file with the service names, paths, users and package names of the
+ platform, read by a PHP class and a POSIX shell library that every
+ Tlania component uses instead of detecting the operating system.
+
+Package: tlania-control-panel
+Priority: optional
+Section: web
+Installed-Size: 836
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.10
+Depends: php-cli, php8.4-cli, php8.4-sqlite3, tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.31), tlania-pbx (>= 5.0.0.20), tlania-reports (>= 5.0.0.14), tlaniapbx (>= 2.12.0.27)
+Filename: pool/main/t/tlania-control-panel/tlania-control-panel_5.0.0.10_all.deb
+Size: 294828
+MD5sum: 86cb0f54dcfb2c163de28385c441450a
+SHA1: abaea2e0e080b1ddd56b8dad8788ffe3891fd6f2
+SHA256: dc67ea34718aff21acdf70efeea708871cc41fce0e66bf78784ddacf762d4bfe
+SHA512: bd82893fdcef463e28e69e7d6fa46854b90372dbd6b68b18e9b0038de80363d26ebfc74230c46b491bb6a6e24e5fb3d0c21a9fc5c45e27142349fa2b0f0cd37a
+Description: Operator Panel of the Tlania web interface
+ Adds the Operator Panel to the PBX menu of the Tlania web interface: a
+ real-time view of extensions, queues, trunks, conferences and parked
+ calls, with drag and drop call origination and hang-up through the
+ Asterisk manager interface.
+ .
+ The Operator group is granted the panel and its call control and layout
+ privileges on the first install; a later revocation by the administrator
+ survives upgrades. The panel layout is kept in the control_panel_design
+ database of tlania-pbx.
+Homepage: https://github.com/tlaniapbx/tlania-control-panel
+
+Package: tlania-email-admin
+Priority: optional
+Section: mail
+Installed-Size: 3130
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.38
+Depends: systemd | systemd-standalone-sysusers | systemd-sysusers, iproute2, cron, cyrus-admin, cyrus-imapd, cyrus-pop3d, libsasl2-modules, openssl, php-cli, php8.4-cli, php8.4-sqlite3, postfix, postfix-lmdb, sasl2-bin, ssl-cert, tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.31)
+Recommends: php8.4-zip, roundcube, roundcube-plugins, spamassassin
+Filename: pool/main/t/tlania-email-admin/tlania-email-admin_5.0.0.38_all.deb
+Size: 2167104
+MD5sum: 778a3ca9d3e3455cdcfaee76e2eaa1a8
+SHA1: b2f0bf725ddd533e3ad2db7c696f3da5e6e92be4
+SHA256: 174cac8108e58267a8b61c4deb1a4067f939cc7b8adf2af440b286f0a8d991bf
+SHA512: 06da932c117132b267bcb0c6fb352a9f344e8d05ddc079de64c7970c712d8d3c14ed6b683ce3d15d1cbed594155c2d2e7fcb80fb4178f7b104ee83a7778ff1f2
+Description: email module of the Tlania web interface
+ Adds the Email menu to the Tlania web interface: mail domains and
+ accounts (Cyrus IMAP mailboxes, SASL passwords), relay networks, remote
+ SMTP, mailing lists, the spam filter (SpamAssassin), vacation replies,
+ statistics and the Roundcube webmail.
+ .
+ The package configures the Postfix and Cyrus IMAP of Debian for Tlania:
+ Postfix delivers to Cyrus through LMTP, authenticated submission runs
+ on port 587, and /etc/imapd.conf and /etc/cyrus.conf are diverted and
+ managed by the package.
+Homepage: https://github.com/tlaniapbx/tlania-email_admin
+
+Package: tlania-endpointconfig2
+Priority: optional
+Section: comm
+Installed-Size: 5880
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.24
+Depends: nmap, php8.4-mysql, php8.4-xml, python3, python3-daemon, python3-mysqldb, python3-paramiko, python3-tempita, tftpd-hpa, tlania-agenda (>= 5.0.0.14), tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.31), tlania-pbx, tlaniapbx (>= 2.12.0.27)
+Recommends: libphp-simplepie
+Filename: pool/main/t/tlania-endpointconfig2/tlania-endpointconfig2_5.0.0.24_all.deb
+Size: 2283156
+MD5sum: 1acecc8b231f87f356f75b29df00d8ca
+SHA1: 645c361eda08addb0b50b75e7759f393e6dfa5d0
+SHA256: b837320173a74d23ed6e6581485cb83fd672b9febabd0171651ec50e1e0840b1
+SHA512: cdd46a8bf7457c9b07daa7b36f7627b475c4f46fbfc07d24ffe3f7927cda28c2bfa603eb27e7293278c9964a7ca64c59c75760bd1b6782110e80cffe222f8702
+Description: endpoint configurator of the Tlania web interface
+ Adds the Endpoint Configurator to the PBX menu of the Tlania web
+ interface: it scans the network for IP phones, assigns extensions to
+ them and writes their provisioning files (TFTP and HTTP) for the
+ supported vendors.
+ .
+ The phone files are served by tftpd-hpa from the TFTP root of the
+ platform (/srv/tftp); the phone services (directory, phonebook) are
+ published by Apache without the HTTPS redirect of the interface.
+Homepage: https://github.com/tlaniapbx/tlania-endpointconfig2
+
+Package: tlania-extras
+Priority: optional
+Section: web
+Installed-Size: 161
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.9
+Depends: php8.4-sqlite3, tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.31)
+Recommends: php8.4-mbstring, postfix
+Filename: pool/main/t/tlania-extras/tlania-extras_5.0.0.9_all.deb
+Size: 54608
+MD5sum: 27720e39d9d3595b76fd4b26e53c1a7c
+SHA1: 62083b62e4f4a73c051db41a4457ca26c1bd3ce5
+SHA256: 1f59985459d5064c5a67e418517514a43756ea58b40a4933c635291c79aa79a3
+SHA512: 43d6efa1afd63566835347d1cd1749b1e0cfcb140ac500562d3cd9f0aad9758b854fc993802e00dc8fc43ff549d1dfb96ffdd668e09d74ec818299b8eba7660a
+Description: Meet video conference module of the Tlania web interface
+ Adds the Extras menu with Tlania Meet to the Tlania web interface: an
+ administrator or user creates a video conference room, sends the
+ invitations by email and joins the room inside the interface.
+ .
+ The rooms are hosted on the third-party service https://issabel.video,
+ which this package neither installs nor controls; the invitations leave
+ through the local sendmail command (postfix is recommended). The module
+ keeps its rooms and the invitation counters in /var/www/db/meet.db.
+Homepage: https://github.com/tlaniapbx/tlania-extras
+
+Package: tlania-firstboot
+Priority: optional
+Section: admin
+Installed-Size: 140
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.19
+Depends: cracklib-runtime, dialog, kbd, mariadb-client, mariadb-client-core, mariadb-server, nftables, openssl, php-cli, php-pear, php8.4-cli, php8.4-mysql, php8.4-sqlite3, sasl2-bin, sqlite3, ssl-cert, systemd, tlania-config-helpers (>= 5.0.0.10)
+Recommends: tlania-asterisk, tlania-framework, tlania-security, tlaniapbx
+Filename: pool/main/t/tlania-firstboot/tlania-firstboot_5.0.0.19_all.deb
+Size: 35712
+MD5sum: 7e7817692db1cc7b7ce9b9be1670a508
+SHA1: 706245bc341670790585a64c9c81695f44425a88
+SHA256: 1de1e051eb450c8fec53e478ccde08adf409614cf51eb26f081748fa52aed48c
+SHA512: f4cc1bdde4aec1bc0adf7a0eb2a6ef60f3429dd7f1ffcdb1dbeabd0b730cb88b757c2b43381010cdd6f8768d80209fb9bb9d822d2d88c2e39abcffc606790a06
+Description: first boot setup of the Tlania PBX distribution
+ Steps that cannot be prepared when the system is installed from the
+ image and run on its first boot instead: the MariaDB root and web
+ administrator passwords (dialogs on tty1, or an answers file), the
+ deferred TlaniaPBX install_amp, the self-signed TLS certificate of the
+ web server and the activation of the Tlania firewall.
+ .
+ The tlania-firstboot and amportal-reload units are enabled when the
+ package is installed and only run while a step is pending
+ (/var/lib/tlania-firstboot/pending, created while /etc/tlania.conf has
+ no MariaDB root password). The package also ships
+ tlania-admin-passwords, which changes those passwords later.
+Homepage: https://github.com/tlaniapbx/tlania-firstboot
+
+Package: tlania-framework
+Priority: optional
+Section: web
+Installed-Size: 24204
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.55
+Depends: systemd | systemd-standalone-sysusers | systemd-sysusers, apache2, cron, gnupg, logrotate, mariadb-client, mariadb-server, perl, php-pear, php-cli, php8.4-cli, php8.4-curl, php8.4-fpm, php8.4-gd, php8.4-mbstring, php8.4-mysql, php8.4-soap, php8.4-sqlite3, php8.4-xml, procps, python3, python3-gdbm, sasl2-bin, sqlite3, ssl-cert, sudo, tlania-config-helpers (>= 5.0.0.10), ucf
+Recommends: tlania-firstboot, tlania-system
+Filename: pool/main/t/tlania-framework/tlania-framework_5.0.0.55_all.deb
+Size: 7118156
+MD5sum: 75530e4cf9d7dfbe232dca3a02c22609
+SHA1: c2394d5cba232d209096898e8b6d4669a32d152e
+SHA256: 3b1cb32cb9ca36e87a293f362f1660cc35627bc440566e1fea962c65042aac17
+SHA512: aae6d3d51602c6aae2e04812d5a24aebdc0eb4e0ce61dfc3887b6b8ff34f58e75f6cae2538e1b757ffebdb3f16e2c17fd2c93ef4558daf394dc5d1c5447305ce
+Description: Tlania web administration framework
+ The web interface of the Tlania PBX distribution: login, users and
+ groups, menus and permissions, the module framework, the REST API and
+ the root helpers the interface calls through sudo.
+ .
+ PHP runs in its own php-fpm pool as the asterisk user behind Apache
+ (proxy_fcgi); everything is configured through drop-in files. The
+ package owns the dpkg trigger that applies the menus, databases and
+ installers of every Tlania module once per dpkg run
+ (tlania-module-sync).
+Homepage: https://github.com/tlaniapbx/tlania-framework
+
+Package: tlania-framework-themes-extra
+Priority: optional
+Section: web
+Installed-Size: 2132
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Source: tlania-framework
+Version: 5.0.0.55
+Depends: tlania-framework (= 5.0.0.55)
+Filename: pool/main/t/tlania-framework/tlania-framework-themes-extra_5.0.0.55_all.deb
+Size: 1374084
+MD5sum: bad84934be1ebced6e85025dafe514de
+SHA1: c2c75aebcbcdaea1efd3ff89463bc28da71413a2
+SHA256: 857db43aee00b7979983ae10d2266a62e317745e7fee2155c3398c344612001e
+SHA512: ddd5d2437bc78d3d805396db3a08e71dc1e282a1b5cca6540ddc430f2b4e3826622b8588aee9cd2fdc3e257052b1cad9aac3bf01e4cf2971d9f64f8175015bb3
+Description: additional themes for the Tlania web interface
+ Extra themes of the Tlania web interface: the right-to-left Farsi
+ theme.
+Homepage: https://github.com/tlaniapbx/tlania-framework
+
+Package: tlania-geoip
+Priority: optional
+Section: admin
+Installed-Size: 99
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Version: 1.6.12.10
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgeoip1t64 (>= 1.6.12), libstdc++6 (>= 13.1), curl, python3, unzip
+Recommends: geoip-bin, tlania-framework
+Filename: pool/main/t/tlania-geoip/tlania-geoip_1.6.12.10_amd64.deb
+Size: 31012
+MD5sum: 20b8769b9d1a26dd8b27e9157622e3ea
+SHA1: 2877e30ca898620692117f827d842c6bc59ea6c6
+SHA256: 95b0d289d494d02b50cc76b9877663aab010e3803f138d268b58d53c6cd3b7db
+SHA512: cb1924e297286a90c0005a1c10b69cb2ee561ebc96fbc5fec240cbe5746c067d23888b18235b594672862933d746eceb21661cc95792d0356aad38b0258bd086
+Description: GeoIP country data updater of the Tlania PBX distribution
+ Keeps the GeoIP country data of Tlania up to date through a daily systemd
+ timer: the GeoLite2-Country-CSV files read by the firewall country rules
+ of tlania-security (/usr/share/GeoIP/GeoLite2-Country-CSV) and the legacy
+ GeoIP.dat read by geoiplookup.
+ .
+ Data comes from MaxMind GeoLite2 when a license key is stored in
+ /etc/geoip_key.conf, otherwise from the keyless DB-IP country lite
+ database. Failures are reported on the Tlania dashboard when
+ tlania-framework is installed.
+Homepage: https://github.com/tlaniapbx/tlania-geoip
+
+Package: tlania-geoip-dbgsym
+Priority: optional
+Section: debug
+Installed-Size: 229
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Source: tlania-geoip
+Version: 1.6.12.10
+Depends: tlania-geoip (= 1.6.12.10)
+Filename: pool/main/t/tlania-geoip/tlania-geoip-dbgsym_1.6.12.10_amd64.deb
+Size: 202560
+MD5sum: 952a58eceb0acd0fcc436e7e181de5e7
+SHA1: a81fd100e672170e7b8f5d14a89753382c2d093c
+SHA256: 6cc6c671df8ba5f0d185ff33fa304cd68c46dd029491ea589b326f4f76a46447
+SHA512: f5967d60c9338f8adcd0f51cb823a92915bdf358ea4dce5d0d109828068af49fb042c3c4d4c9f7aec7f1874f1fcbbf62b5712ab030d6503af9690736d432ed97
+Description: debug symbols for tlania-geoip
+Auto-Built-Package: debug-symbols
+Build-Ids: 1549afad68bc88d34f674dfc13f42293904132df
+
+Package: tlania-my-extension
+Priority: optional
+Section: web
+Installed-Size: 550
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.9
+Depends: php-cli, php8.4-cli, php8.4-sqlite3, tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.31), tlaniapbx (>= 2.12.0.27)
+Recommends: php8.4-soap
+Filename: pool/main/t/tlania-my-extension/tlania-my-extension_5.0.0.9_all.deb
+Size: 302652
+MD5sum: 85f620df3450d09c9444bd591ddb8d1d
+SHA1: 8dc2f74d5c844712cbc7c066ed4e91227c597629
+SHA256: 11d1b910198ed1ac3f639f9aa17ce9dd6cc366ced323b46d31e5fb746425f717
+SHA512: 19d1c21aaed1318c31f72491eb71b8bca069b484fb45eea682f8c412ac2299a211d086c836a23ab2e20a383929eec156bde77b860320aaaf9ff1f7b40c6e4f03
+Description: Self-service extension settings module of the Tlania web interface
+ Adds a self-service page for extension users to the Tlania web interface:
+ a user who logs in with an extension sets do not disturb, call forwarding,
+ call waiting and the voicemail of that extension, and reads its provisioning
+ QR code. The settings are written to the Asterisk database through the
+ Asterisk manager interface, with the device states the BLF keys use.
+ .
+ Every group other than administrator gets access to the page when the
+ module is applied. A SOAP endpoint offers the same settings to other
+ programs (php8.4-soap is recommended for it).
+Homepage: https://github.com/tlaniapbx/tlania-my_extension
+
+Package: tlania-packetbl
+Priority: optional
+Section: admin
+Installed-Size: 89
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Version: 1.0.10
+Depends: libc6 (>= 2.38), libdotconf0 (>= 1.0.13), libldns3t64 (>= 1.7.1), libnetfilter-queue1 (>= 1.0.2), curl, fail2ban, kmod, nftables, tlania-security (>= 5.0.0.21)
+Filename: pool/main/t/tlania-packetbl/tlania-packetbl_1.0.10_amd64.deb
+Size: 21808
+MD5sum: cef30972f680ef29b8a57596b3942886
+SHA1: aeb789ba03add632dc1738ae714022a06d644435
+SHA256: eebf67d5a8c8049a20e0f794bca30341988b4d6550082496e755f7527f82f8ec
+SHA512: e9839e989ef82c4302e961de0201fe4c4eee399f3be117691fb3ec999c8204f6ea63eec9439749830d7e7498fcb13bdab9b52234c016d304a67fe883ab05b648
+Description: DNS block list filter for SIP of the Tlania PBX distribution
+ packetbl checks the source address of new SIP connections against DNS
+ block lists. The kernel hands the packets to it through NFQUEUE from a
+ chain of the Tlania nftables table (inet tlania), after the Tlania
+ firewall rules; when packetbl is not running the packets are accepted.
+ .
+ The package also adds the tlaniarbl report action to the asterisk jail of
+ fail2ban. Block list lookups and reports are off until the administrator
+ configures them.
+Homepage: https://github.com/tlaniapbx/tlania-packetbl
+
+Package: tlania-packetbl-dbgsym
+Priority: optional
+Section: debug
+Installed-Size: 74
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Source: tlania-packetbl
+Version: 1.0.10
+Depends: tlania-packetbl (= 1.0.10)
+Filename: pool/main/t/tlania-packetbl/tlania-packetbl-dbgsym_1.0.10_amd64.deb
+Size: 35892
+MD5sum: aa492d43c5ef7e5b1e80616fe6b1520a
+SHA1: d9cf03961a56dc8588c611f40ea98d960ffe979f
+SHA256: 97e66902fd97a9e65aa88742bd23a84c85f21a9e56ee987f5934abc138b79905
+SHA512: 515d9a3620770d0c7f6a70dec1ceef1ca25af5f99ba1f7ae5fdd64e32d58c00ce6a1b407b3f86b8f6fe340e559c129a2c1b50d0d78c26c0a120f85e4147c4994
+Description: debug symbols for tlania-packetbl
+Auto-Built-Package: debug-symbols
+Build-Ids: 8a415105ae59b5db74bfa76f0fd973edf9b1626c f2ef8f5c2f34526eafc30cf4c7b7c7cb4619c0df
+
+Package: tlania-pbx
+Priority: optional
+Section: comm
+Installed-Size: 13968
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.26
+Depends: php-cli, php8.4-cli, php8.4-sqlite3, procps, psmisc, sqlite3, tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.31), tlaniapbx (>= 2.12.0.27), vsftpd
+Recommends: perl
+Suggests: festival, libasterisk-agi-perl, libdata-uuid-perl, libdate-manip-perl, libmail-imapclient-perl, libmime-tools-perl, libttspico-utils
+Filename: pool/main/t/tlania-pbx/tlania-pbx_5.0.0.26_all.deb
+Size: 9435952
+MD5sum: b5ea7ffdd9ab644b3f6621a3e1c341bd
+SHA1: 87af5240af1c21b0c8f71a569d3b415db13c71ca
+SHA256: 2d9b89f6d2e612012d2e62014ba4ad92c091e3e07871cef84aa96098a529dbdf
+SHA512: 9d9eeb133a4381ade3c567929df813a64d76b7d18e8585bd5445b3faafd05726b3dc1b606ef7932f05f9e9a44669d29b1a728e7f6b3a89649455779f0b98b2d6
+Description: PBX module of the Tlania web interface
+ Adds the PBX menu to the Tlania web interface: the tlaniaPBX
+ configuration, voicemail, recordings, monitoring, conferences, the
+ Asterisk CLI, the file editor, batch extensions and QR provisioning, and
+ the Festival text-to-speech server page.
+ .
+ It also ships the AGI scripts (wake-up calls, weather, conference
+ booking), the music on hold of Tlania, the websocket proxy of the
+ Asterisk web phones for Apache and the single sign-on from the Tlania
+ login into the tlaniaPBX administration. Festival and pico are only
+ suggested: the text-to-speech page and AGI scripts degrade without them.
+Homepage: https://github.com/tlaniapbx/tlania-pbx
+
+Package: tlania-portknock
+Priority: optional
+Section: admin
+Installed-Size: 38
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Version: 5.0.0.7
+Depends: libc6 (>= 2.34), libpcap0.8t64 (>= 1.5.1)
+Filename: pool/main/t/tlania-portknock/tlania-portknock_5.0.0.7_amd64.deb
+Size: 12808
+MD5sum: 5a5590e94b8417c7d4d6a9de23bba08a
+SHA1: 5081079f030b2f9b2e3caca634fecfb66726048e
+SHA256: 7c5366a010f827d01e2fdfa8763b8d7d9fe6e3d84576ef2fb60f6d96f35ee5ff
+SHA512: 19281b757d729defe361d1fb2a2b7a9cd17f253b850be442a648192174ef64953ebd2c21c6c26a9d2c914c9deb28943cde2bfecdcbcffabd6caea8fc62e546a5
+Description: single-packet port-knocking listener of the Tlania PBX distribution
+ udp-portknock listens with libpcap for UDP packets sent to one port of a
+ network interface, checks that the payload is a well-formed knock
+ ("username:base64payload") and runs the validator program given on the
+ command line with the interface, source address, user name and payload.
+ .
+ Decryption and authorization belong to the validator; the Tlania firewall
+ (tlania-security) ships the validator and the tlania-portknock.service
+ unit that runs this listener.
+Homepage: https://github.com/tlaniapbx/tlania-portknock
+
+Package: tlania-portknock-dbgsym
+Priority: optional
+Section: debug
+Installed-Size: 40
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: amd64
+Source: tlania-portknock
+Version: 5.0.0.7
+Depends: tlania-portknock (= 5.0.0.7)
+Filename: pool/main/t/tlania-portknock/tlania-portknock-dbgsym_5.0.0.7_amd64.deb
+Size: 19124
+MD5sum: f45cf73d4ba74d720a893e76a6ee71af
+SHA1: 69ecdf0ebe42a450c5da7a7e1a3139930a205164
+SHA256: b8b706a556df9afedae31f772469239781544336152427cda00ddf27b9d6fae3
+SHA512: e7a7ae83c27b91a34eee43425d56dd3d8f11190664bcf89da38f0897e7cc2b936d283e91925cda9463f296ca17648eb60694fa401ad6767c59973edf477b4527
+Description: debug symbols for tlania-portknock
+Auto-Built-Package: debug-symbols
+Build-Ids: ce702e9324a0979392eb39a32727fca5ec682bef
+
+Package: tlania-prosody-auth
+Priority: optional
+Section: net
+Installed-Size: 46
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 1.0.12
+Depends: lua-dbi-sqlite3, openssl, php-cli, php8.4-cli, php8.4-sqlite3, prosody (>= 13.0), tlania-config-helpers (>= 5.0.0.10)
+Filename: pool/main/t/tlania-prosody-auth/tlania-prosody-auth_1.0.12_all.deb
+Size: 11132
+MD5sum: 065c57005db4f7befc982a46a00af12f
+SHA1: 35ee7b88631ba3e14c7f0e172251cf44e2a2e5e8
+SHA256: 4b1dcad846584fc5d7781a3364bf895b4ac65b5e31f9a9ae8019055c21b9cff9
+SHA512: ed90825e8e8ba84a2575c51ba1df6d37d00dc3c10f545c92818036230684f0b773d9e26343d9ca763dcda5e8a8225ed7bc88899e626da9016b5bcd2372e8e1e2
+Description: Tlania authentication and shared roster for the Prosody XMPP server
+ Authenticates the XMPP users of the "tlania" virtual host of Prosody
+ against the web users of Tlania (acl.db, read-only) and publishes them
+ as the shared roster group "Tlania".
+ .
+ The package adds two conf.d snippets (the "tlania" host and the
+ WebSocket HTTPS port 5281), creates a self-signed certificate for the
+ host when none exists and ships the root helper that rewrites the
+ shared roster when web users change.
+Homepage: https://github.com/tlaniapbx/tlania-prosody-auth
+
+Package: tlania-release
+Priority: optional
+Section: misc
+Installed-Size: 38
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 0.1.0~alpha3
+Depends: tlania-archive-keyring, ucf
+Filename: pool/main/t/tlania-release/tlania-release_0.1.0~alpha3_all.deb
+Size: 6268
+MD5sum: 2ceee290e63b8abc0b915202c662eb18
+SHA1: 10f08da250bcfceaf763c89c3e558e2883ce09c7
+SHA256: e266021e89957a92d267dec4bdce0a3cb7ae1c2a48980699e5767b3887f10f7e
+SHA512: 90a8a0b1a75ebc4e8865d27608f2de7584177be738380a61e05ed3e6a261e2ae5ff90237a7ba8e66ac21fb8e2d92e2a2862f5d0cefabc79616cafd713be1bed7
+Description: Tlania release file and package repository configuration
+ Release identity of Tlania, a PBX distribution based on Issabel:
+ /etc/tlania-release, the APT source of the Tlania repository (signed
+ metadata, testing channel enabled for the alpha), the APT pin that
+ prefers Tlania packages, the dpkg vendor file, the console and login
+ banners, and the update policy of a Tlania system (unattended security
+ updates only, no automatic reboot, Asterisk never restarted by
+ needrestart, no changelog downloads by apt-listchanges).
+ .
+ Tlania is distributed with Debian 13 packages; Tlania is not Debian and
+ is not endorsed by the Debian project. The operating system identity
+ files are left untouched.
+Homepage: https://github.com/tlaniapbx/tlania-distro
+Multi-Arch: foreign
+
+Package: tlania-reports
+Priority: optional
+Section: web
+Installed-Size: 12265
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.16
+Depends: php8.4-mysql, php8.4-sqlite3, tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.30), tlania-pbx (>= 5.0.0.20)
+Recommends: php8.4-soap
+Filename: pool/main/t/tlania-reports/tlania-reports_5.0.0.16_all.deb
+Size: 5433356
+MD5sum: 76ba3a97f220c025d0e50a4bc8fce7e1
+SHA1: bb642a5db9bfb57e6ad6cb6a341a2011374165ed
+SHA256: b0aeaa04bd600aaf590b8b34698b7a74ca877bc8a0f7b8ac6a01d8332cacaa9b
+SHA512: 524c5f1cb67510f85ada8ba3d7e8f9b37da15fafb8139550407d81ed70061b90d13eaac548cd32706c8aefa16d3a50dda4868d441d2daea7d295f7b92b4112bc
+Description: reports module of the Tlania web interface
+ Adds the Reports menu to the Tlania web interface: CDR report, channel
+ usage, billing (rates, billing report, destination distribution, billing
+ setup), Asterisk logs, graphic report, summary by extension and missed
+ calls. The charts are drawn in the browser.
+ .
+ The call detail records are read from MariaDB; the billing rates are
+ kept in rate.db, which remove keeps and purge drops. The package also
+ ships the shared libraries paloSantoCDR, paloSantoTrunk, paloSantoRate
+ and paloSantoQueue used by other Tlania modules.
+Homepage: https://github.com/tlaniapbx/tlania-reports
+
+Package: tlania-security
+Priority: optional
+Section: admin
+Installed-Size: 4455
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.27
+Depends: ucf, curl, fail2ban, nftables, php-cli, php8.4-cli, php8.4-sqlite3, sqlite3, tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.30), tlania-pbx (>= 5.0.0.20), tlania-reports (>= 5.0.0.14), tlania-system (>= 5.0.0.29), tlaniapbx (>= 2.12.0.27), unzip
+Recommends: certbot, geoip-bin, python3-certbot-apache, tlania-portknock
+Filename: pool/main/t/tlania-security/tlania-security_5.0.0.27_all.deb
+Size: 2388660
+MD5sum: 7493cdfed9ee3a579ba9651adead4ff6
+SHA1: 1d6b97f96670d93391539e52638446aa65e9ce28
+SHA256: 93b92d30c2af7462565370a9b7afb5f1056b012d10980325a5af265c05324168
+SHA512: 8d1b8fcfa7daae2586941eec3b789c78d0c071f938fcc8a6b97b8719f0ebc5e1b07d704734f5676fe60f42d842c031ffe7114d0e09eb60531c0f931d10868670
+Description: security module of the Tlania web interface
+ Adds the Security menu to the Tlania web interface: the nftables firewall
+ (table inet tlania, loaded at boot by tlania-firewall.service), port
+ knocking (tlania-portknock.service with udp-portknock), fail2ban jails
+ and the banned address list, GeoIP country rules, Let's Encrypt
+ certificates, weak secret and access audits and advanced settings.
+ .
+ The fail2ban jail file /etc/fail2ban/jail.d/tlania.conf is managed with
+ ucf. The firewall rules and the databases stay on remove; purge drops the
+ databases.
+Homepage: https://github.com/tlaniapbx/tlania-security
+
+Package: tlania-storage
+Priority: optional
+Section: admin
+Installed-Size: 143
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 4.0.0.10
+Depends: dosfstools, e2fsprogs, gawk, parted, rsync, tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.30), tlania-system (>= 5.0.0.29), udev
+Filename: pool/main/t/tlania-storage/tlania-storage_4.0.0.10_all.deb
+Size: 45052
+MD5sum: 996893143730dfe9ea10c4f9f745a4cc
+SHA1: ff9e90ab202ce1723220086dbd5d83b5f1f22253
+SHA256: baeb85d0146980d921e0e66edfc38257dab5f7f4dc9bf6726123ed0362eb5aea
+SHA512: 1d8b2013d7bcf4a7648cc41491bf6db22768766c89a843c196cfcdaceb5cc036bc82ed88fb4741c39b5f33f16725f04662a5def60107c76d42c97a3f8cc2bc4c
+Description: storage module of the Tlania web interface
+ Adds the Storage menu (under System) to the Tlania web interface: it
+ formats USB disks and SD cards and mounts one of them as the Asterisk
+ spool (/var/spool/asterisk), so recordings and voicemail are stored on
+ it.
+ .
+ The web module leaves mount and unmount requests in
+ /usr/share/tlania/storage; storage.path starts storage.service, which
+ runs the root helper on them.
+Homepage: https://github.com/tlaniapbx/tlania-storage
+
+Package: tlania-system
+Priority: optional
+Section: admin
+Installed-Size: 8946
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 5.0.0.46
+Depends: at, chrony, dmsetup, gawk, hdparm, iproute2, iputils-ping, iputils-tracepath, kea-dhcp4-server, lshw, mariadb-client, network-manager, php-cli, php-pear, php8.4-cli, php8.4-soap, php8.4-sqlite3, procps, sasl2-bin, tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.34)
+Recommends: cyrus-imapd, postfix, tlania-email-admin
+Suggests: libphp-simplepie
+Filename: pool/main/t/tlania-system/tlania-system_5.0.0.46_all.deb
+Size: 6459588
+MD5sum: bceddfd1264877dcda0200b10f7ef998
+SHA1: 477cdafb10c4790e36cd30bf9c5358cf71a4ef8c
+SHA256: 8d82586a30dc359c79d7039e15cd52f28a7ef661b478d8c54aad695b002e61ee
+SHA512: 60ef65cadc206cc7f975f2f23e418361b6e04121d3f47dde6777dad1896e1c7080a401f469c7a65955db1e9d5eb8cdffdc141b122d17f2f3e8a74a9a72a912a5
+Description: system module of the Tlania web interface
+ Adds the System menu to the Tlania web interface: dashboard and its
+ applets, network parameters (NetworkManager), DHCP server (Kea DHCPv4),
+ ping, shutdown, hardware detector, package updates (apt), backup and
+ restore, time and currency preferences.
+ .
+ The privileged helpers in /usr/share/tlania/privileged run as root
+ through tlania-helper; the backup engine keeps its restore points in
+ /var/lib/tlania/backupengine and the backups in /var/www/backup, which
+ neither remove nor purge delete.
+Homepage: https://github.com/tlaniapbx/tlania-system
+
+Package: tlaniapbx
+Priority: optional
+Section: comm
+Installed-Size: 49316
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Version: 2.12.0.48
+Depends: cron, gettext, libwww-perl, liblwp-protocol-https-perl, liburi-perl, mariadb-client, mariadb-server, mpg123, odbc-mariadb, perl, php-cli, php-pear, php8.4-cli, php8.4-curl, php8.4-mbstring, php8.4-mysql, php8.4-xml, procps, psmisc, sox, sudo, tlania-asterisk, tlania-asterisk-odbc, tlania-config-helpers (>= 5.0.0.10), tlania-framework (>= 5.0.0.30), unixodbc
+Recommends: flite, ghostscript, libtiff-tools, tlania-system (>= 5.0.0.42)
+Filename: pool/main/t/tlaniapbx/tlaniapbx_2.12.0.48_all.deb
+Size: 22881832
+MD5sum: 16e195e2f021c596290ed6e76ea8d50e
+SHA1: 6e1ebed29b8206198716d35fbda90ec699245422
+SHA256: 841bc2f0ccd9e9984dee31c64d6ef70075da48bd1dd24cbbbd7bd2c4c8f9210d
+SHA512: 0d5ee30913cc1caa4e95d545de63d15213c3c020505d8c2d207f96d596a78782dad2e272f5266d923b10557cc9353433db9e0dfe1b8c825848c3a1b6024d0aa6
+Description: PBX engine and administration pages of the Tlania distribution
+ tlaniaPBX (derived from FreePBX 2.x) generates the Asterisk
+ dialplan and configuration from its MariaDB database and provides the PBX
+ pages of the Tlania web interface: extensions, trunks, routes, queues, IVR,
+ voicemail, CDR reports and the other PBX modules.
+ .
+ The package installs the source tree in /usr/src/tlaniaPBX; install_amp
+ deploys it into the web root, AMPBIN and /etc/asterisk once Asterisk and
+ MariaDB run (at the end of the dpkg run, or on the first boot through the
+ /installamp marker).
+Homepage: https://github.com/tlaniapbx/tlaniaPBX
+

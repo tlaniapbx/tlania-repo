@@ -1,0 +1,3 @@
+# Tlania APT snapshot manifest (repo/publish.sh): pool files of one snapshot,
+# paths relative to debian/. Signed with the repository signing subkey.
+Snapshot: empty
