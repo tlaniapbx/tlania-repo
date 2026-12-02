@@ -421,7 +421,7 @@ Vcs-Browser: https://github.com/tlaniapbx/tlania-prosody-auth
 Vcs-Git: https://github.com/tlaniapbx/tlania-prosody-auth.git -b debian13
 
 Package: tlania-release
-Binary: tlania-release, tlania-archive-keyring, tlania, tlania-branding
+Binary: tlania-release, tlania-archive-keyring, tlania-dahdi, tlania, tlania-branding
 Version: 0.1.0~alpha3
 Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
 Build-Depends: debhelper-compat (= 13), gnupg
@@ -430,22 +430,23 @@ Standards-Version: 4.7.2
 Format: 3.0 (native)
 Directory: pool/main/t/tlania-release
 Files:
- c8980334f7560ac3ff561894680e5680 971 tlania-release_0.1.0~alpha3.dsc
- 85105eed684f2715d23080d1cf9409d5 148344 tlania-release_0.1.0~alpha3.tar.xz
+ 5460c84fc3526299e0e9abd1e0e0e2a5 1026 tlania-release_0.1.0~alpha3.dsc
+ a34fe59ba91777704a611a6477a34270 150452 tlania-release_0.1.0~alpha3.tar.xz
 Checksums-Sha1:
- 5436a9200a599bad8c5fecec0ca83499be44ae59 971 tlania-release_0.1.0~alpha3.dsc
- d0f9f7115cdd85b881e4c289e22c8ab9f9174321 148344 tlania-release_0.1.0~alpha3.tar.xz
+ e1dc137343428377f2d754a543afffd44624aaad 1026 tlania-release_0.1.0~alpha3.dsc
+ 8d98f1ea8ecd082da06b3595a3055e467b55a650 150452 tlania-release_0.1.0~alpha3.tar.xz
 Checksums-Sha256:
- 752725ae4e9cb141d0c95084dd371e6845720a04392be67cf9c3112819a44bad 971 tlania-release_0.1.0~alpha3.dsc
- a73f129a4bf67431afc8a1b4ebe752a4c7eae2a9f6ee9ee89c462c220fcec4fc 148344 tlania-release_0.1.0~alpha3.tar.xz
+ fad3f0cd42fd06d17d53401e764c1d896ffb0c703d055500b20203b7a182255e 1026 tlania-release_0.1.0~alpha3.dsc
+ 8c88d1010e9f58aef77e10766540793df83a98206b5d343463b6446998cdd974 150452 tlania-release_0.1.0~alpha3.tar.xz
 Checksums-Sha512:
- 4affacd392d4f47c32529c42ce77d845664f1efa5927eca59c4f065c0f9a6af563849cc20182c922c2d2328cfd8d42a58cfa5c1c0d90a771eeb9df5e5e644e6e 971 tlania-release_0.1.0~alpha3.dsc
- 3b1f682bd72e5b33c322518e97f1f69cc5475b17496ee5c87e70af91fec48bc5ebdc66992ac7ddad5ad50489c4077aa5a4d740f8b9acd2eb9b01e72b0a929063 148344 tlania-release_0.1.0~alpha3.tar.xz
+ 89fdebf1e36c6c38c085fe9af2a913dfb68c4dbc591326a24a8e348999105056231a43c2352a0683fe8c765ee4b11b663e1536af9d21d1f9edeaa3569e3c26af 1026 tlania-release_0.1.0~alpha3.dsc
+ 6a8f17a8d5016ebb18029d29ec8ceb5b2be059eaf607286bd512b4fcd822eb7e8391d0539f674dc2c01c4252dee3ae1aa9c615b2d4a2fd61f74ebcfb9143b082 150452 tlania-release_0.1.0~alpha3.tar.xz
 Homepage: https://github.com/tlaniapbx/tlania-distro
 Package-List:
  tlania deb metapackages optional arch=all
  tlania-archive-keyring deb misc optional arch=all
  tlania-branding deb misc optional arch=all
+ tlania-dahdi deb misc optional arch=all
  tlania-release deb misc optional arch=all
 Vcs-Browser: https://github.com/tlaniapbx/tlania-release
 Vcs-Git: https://github.com/tlaniapbx/tlania-release.git -b debian13

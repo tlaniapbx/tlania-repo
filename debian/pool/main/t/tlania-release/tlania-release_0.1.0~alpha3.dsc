@@ -1,6 +1,6 @@
 Format: 3.0 (native)
 Source: tlania-release
-Binary: tlania-release, tlania-archive-keyring, tlania, tlania-branding
+Binary: tlania-release, tlania-archive-keyring, tlania-dahdi, tlania, tlania-branding
 Architecture: all
 Version: 0.1.0~alpha3
 Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
@@ -13,10 +13,11 @@ Package-List:
  tlania deb metapackages optional arch=all
  tlania-archive-keyring deb misc optional arch=all
  tlania-branding deb misc optional arch=all
+ tlania-dahdi deb misc optional arch=all
  tlania-release deb misc optional arch=all
 Checksums-Sha1:
- d0f9f7115cdd85b881e4c289e22c8ab9f9174321 148344 tlania-release_0.1.0~alpha3.tar.xz
+ 8d98f1ea8ecd082da06b3595a3055e467b55a650 150452 tlania-release_0.1.0~alpha3.tar.xz
 Checksums-Sha256:
- a73f129a4bf67431afc8a1b4ebe752a4c7eae2a9f6ee9ee89c462c220fcec4fc 148344 tlania-release_0.1.0~alpha3.tar.xz
+ 8c88d1010e9f58aef77e10766540793df83a98206b5d343463b6446998cdd974 150452 tlania-release_0.1.0~alpha3.tar.xz
 Files:
- 85105eed684f2715d23080d1cf9409d5 148344 tlania-release_0.1.0~alpha3.tar.xz
+ a34fe59ba91777704a611a6477a34270 150452 tlania-release_0.1.0~alpha3.tar.xz

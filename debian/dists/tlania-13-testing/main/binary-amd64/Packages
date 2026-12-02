@@ -391,6 +391,31 @@ Description: Operator Panel of the Tlania web interface
  database of tlania-pbx.
 Homepage: https://github.com/tlaniapbx/tlania-control-panel
 
+Package: tlania-dahdi
+Priority: optional
+Section: misc
+Installed-Size: 27
+Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
+Architecture: all
+Source: tlania-release
+Version: 0.1.0~alpha3
+Depends: dahdi-dkms, dahdi-linux, dahdi, linux-headers-amd64, tlania-asterisk-dahdi, kmod, udev
+Filename: pool/main/t/tlania-release/tlania-dahdi_0.1.0~alpha3_all.deb
+Size: 5760
+MD5sum: 10c614bea68e93637919b97c30ff5af8
+SHA1: a6ac11dae97601f7150bd465ca6a2862194ca6b0
+SHA256: a83d5088ba953eb3c9967fb687e8e6e473846bcbeef1a6fd7f47c4eb144cbbf4
+SHA512: 6c711206c68eb1e1ed898435ebcff98eb8175175cebd7b334a803448e258c56422cb8eb6765102593a6941d4f86be0fad1ffcbbfd10e1ccf374b9b474f854a26
+Description: DAHDI telephony drivers and boot setup for Tlania
+ Pulls the DAHDI kernel drivers (built by DKMS for every kernel that has
+ headers), the DAHDI tools and the Asterisk DAHDI channel module, and sets
+ them up at boot: the modules are loaded, the spans of each Digium card are
+ assigned, the channels are configured once with dahdi_genconf and applied
+ with dahdi_cfg, all before Asterisk starts. It succeeds on a machine with no
+ DAHDI hardware. A minimal /etc/asterisk/chan_dahdi.conf is written only when
+ none exists.
+Homepage: https://github.com/tlaniapbx/tlania-distro
+
 Package: tlania-email-admin
 Priority: optional
 Section: mail

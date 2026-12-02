@@ -1,6 +1,6 @@
 # Tlania APT snapshot manifest (repo/publish.sh): pool files of one snapshot,
 # paths relative to debian/. Signed with the repository signing subkey.
-Snapshot: rc2-alpha3
+Snapshot: rc2-alpha3-dahdi
 2ba4c1c898fc077f59f0b4f573b4b0c5903feec25c1a55ef22db1f73c34f2f9c  pool/main/t/tlania-agenda/tlania-agenda_5.0.0.16.dsc
 30a0d247fd897235f1bff66edf7e2c60a7cd9d81b8a0ff992d59600b3989bd80  pool/main/t/tlania-agenda/tlania-agenda_5.0.0.16.tar.xz
 bbafd16ef2550de884264876b0c56994801e93f029356889a66929fa768a1a47  pool/main/t/tlania-agenda/tlania-agenda_5.0.0.16_all.deb
@@ -64,8 +64,9 @@ b8b706a556df9afedae31f772469239781544336152427cda00ddf27b9d6fae3  pool/main/t/tl
 4b1dcad846584fc5d7781a3364bf895b4ac65b5e31f9a9ae8019055c21b9cff9  pool/main/t/tlania-prosody-auth/tlania-prosody-auth_1.0.12_all.deb
 cf663a3e54e89095438da8b4ebb17687a90e380f020b9bdbe5e15cd2aa5221e4  pool/main/t/tlania-release/tlania-archive-keyring_0.1.0~alpha3_all.deb
 915f98517fa37c8f46c7072504b386486608a625fc366431e77191ad994f1263  pool/main/t/tlania-release/tlania-branding_0.1.0~alpha3_all.deb
-752725ae4e9cb141d0c95084dd371e6845720a04392be67cf9c3112819a44bad  pool/main/t/tlania-release/tlania-release_0.1.0~alpha3.dsc
-a73f129a4bf67431afc8a1b4ebe752a4c7eae2a9f6ee9ee89c462c220fcec4fc  pool/main/t/tlania-release/tlania-release_0.1.0~alpha3.tar.xz
+a83d5088ba953eb3c9967fb687e8e6e473846bcbeef1a6fd7f47c4eb144cbbf4  pool/main/t/tlania-release/tlania-dahdi_0.1.0~alpha3_all.deb
+fad3f0cd42fd06d17d53401e764c1d896ffb0c703d055500b20203b7a182255e  pool/main/t/tlania-release/tlania-release_0.1.0~alpha3.dsc
+8c88d1010e9f58aef77e10766540793df83a98206b5d343463b6446998cdd974  pool/main/t/tlania-release/tlania-release_0.1.0~alpha3.tar.xz
 e266021e89957a92d267dec4bdce0a3cb7ae1c2a48980699e5767b3887f10f7e  pool/main/t/tlania-release/tlania-release_0.1.0~alpha3_all.deb
 8f62cf8c00e7d6fa6a47d731e32b04f94a23136b1928dd6fd2b7d70e2f4e25cd  pool/main/t/tlania-release/tlania_0.1.0~alpha3_all.deb
 66dd0da21c3bb04fd32b893861c2cf3b773c22c2a5d172942b5362c6b262843c  pool/main/t/tlania-reports/tlania-reports_5.0.0.16.dsc
