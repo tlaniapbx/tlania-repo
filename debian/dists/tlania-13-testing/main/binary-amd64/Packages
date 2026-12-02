@@ -2,6 +2,29 @@ Package: tlania
 Priority: optional
 Section: metapackages
 Installed-Size: 10
+Maintainer: Evert Daniel Romero Garrido <tlaniapbx@gmail.com>
+Architecture: all
+Source: tlania-release
+Version: 0.1.0~alpha3+1
+Depends: tlania-release (= 0.1.0~alpha3+1), tlania-branding (= 0.1.0~alpha3+1), tlania-archive-keyring, tlania-asterisk, tlania-framework, tlania-framework-themes-extra, tlania-firstboot, tlania-config-helpers, tlaniapbx, tlania-pbx, tlania-system, tlania-security, tlania-email-admin, tlania-reports, tlania-agenda, tlania-endpointconfig2, tlania-my-extension, tlania-extras, tlania-storage, tlania-geoip, tlania-packetbl, tlania-portknock, tlania-prosody-auth, tlania-control-panel, unattended-upgrades, needrestart
+Recommends: roundcube, spamassassin, certbot
+Filename: pool/main/t/tlania-release/tlania_0.1.0~alpha3+1_all.deb
+Size: 3892
+MD5sum: b54c51e8d66ca42681bacf75d238bd1c
+SHA1: c6b4c5386d936e64e461b110e7028a44f20af3f3
+SHA256: 2a5c6acfe762375aee73340b0d413ec318305ef40895ab5926f72f349eaf61b3
+SHA512: 6adf0abfc8a103ba4b8f7459d48b12c2d0c5f1dfed444328abd3cb83bed1ef824f1f70bc4c0ca1a361bd4bfe083eff90fee27aefd5c95604c532b6d91fef9983
+Description: complete Tlania PBX distribution (metapackage)
+ Installs the complete Tlania PBX: Asterisk 24 LTS (tlania-asterisk), the
+ web framework, the PBX engine, every Tlania module and the update policy
+ tools (unattended-upgrades, needrestart). The DAHDI hardware drivers are
+ optional and not installed by this package.
+Homepage: https://github.com/tlaniapbx/tlania-distro
+
+Package: tlania
+Priority: optional
+Section: metapackages
+Installed-Size: 10
 Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
 Architecture: all
 Source: tlania-release
@@ -47,6 +70,28 @@ Description: agenda module of the Tlania web interface
  the contact pictures in /var/www/address_book_images; remove keeps them,
  purge drops the databases and leaves the pictures.
 Homepage: https://github.com/tlaniapbx/tlania-agenda
+
+Package: tlania-archive-keyring
+Priority: optional
+Section: misc
+Installed-Size: 14
+Maintainer: Evert Daniel Romero Garrido <tlaniapbx@gmail.com>
+Architecture: all
+Source: tlania-release
+Version: 0.1.0~alpha3+1
+Filename: pool/main/t/tlania-release/tlania-archive-keyring_0.1.0~alpha3+1_all.deb
+Size: 6584
+MD5sum: f9f4839faff19804d6d6cbbe97922e4c
+SHA1: ebc0558d6629a41d0207cb1f1c1c5dcbd466eb32
+SHA256: feb712dcae9c8b7ead845a5b25df0b89495853ab0c95f4fef7ff5aca9db356df
+SHA512: 0abf0468129b98ac72485343ee2c0c515a4d3d26b24d585b83430dc62b98978766d2d2f0f21e85621f2c752209083a0f4920b2229e249a5cde2c134ed81f11b1
+Description: Tlania archive signing key
+ The public OpenPGP certificate that signs the metadata of the Tlania
+ package repository, installed as
+ /usr/share/keyrings/tlania-archive-keyring.pgp for the Signed-By field
+ of the Tlania APT source. It is not trusted for any other repository.
+Homepage: https://github.com/tlaniapbx/tlania-distro
+Multi-Arch: foreign
 
 Package: tlania-archive-keyring
 Priority: optional
@@ -322,6 +367,30 @@ Package: tlania-branding
 Priority: optional
 Section: misc
 Installed-Size: 82
+Maintainer: Evert Daniel Romero Garrido <tlaniapbx@gmail.com>
+Architecture: all
+Source: tlania-release
+Version: 0.1.0~alpha3+1
+Filename: pool/main/t/tlania-release/tlania-branding_0.1.0~alpha3+1_all.deb
+Size: 41788
+MD5sum: bd664a8b8d3dc81db840e72e6eb683b8
+SHA1: e1cbad20dc2d88eae921bad2c536a8064e7f276f
+SHA256: 9052ab775e9ba2f9467f48648885bf70729b1f6b73d60d3e6ff977ef21263bb3
+SHA512: 34cf290b6e8a3763c431bb523705a00c7b52d03bf8b2a74798a39327681b7f7823a4a26ea9761bd30a54e1f4ac22fb566e1e367227c883a944b484e00e905bca
+Description: Tlania artwork
+ Logos and artwork used by the Tlania web interface, reports and e-mail
+ templates, in /usr/share/tlania/branding: the Tlania logo (SVG and PNG,
+ for dark and light backgrounds), the square symbol (SVG and PNG from 32
+ to 512 pixels), the loading indicator, the browser icon, the PDF report
+ logo and the e-mail template logo. It contains no logo of the operating
+ system nor of the projects Tlania derives from.
+Homepage: https://github.com/tlaniapbx/tlania-distro
+Multi-Arch: foreign
+
+Package: tlania-branding
+Priority: optional
+Section: misc
+Installed-Size: 82
 Maintainer: Evert Daniel Romero Garrido <taniapbx@gmail.com>
 Architecture: all
 Source: tlania-release
@@ -390,6 +459,31 @@ Description: Operator Panel of the Tlania web interface
  survives upgrades. The panel layout is kept in the control_panel_design
  database of tlania-pbx.
 Homepage: https://github.com/tlaniapbx/tlania-control-panel
+
+Package: tlania-dahdi
+Priority: optional
+Section: misc
+Installed-Size: 32
+Maintainer: Evert Daniel Romero Garrido <tlaniapbx@gmail.com>
+Architecture: all
+Source: tlania-release
+Version: 0.1.0~alpha3+1
+Depends: dahdi-dkms, dahdi-linux, dahdi, linux-headers-amd64, tlania-asterisk-dahdi, kmod, udev
+Filename: pool/main/t/tlania-release/tlania-dahdi_0.1.0~alpha3+1_all.deb
+Size: 6344
+MD5sum: 1d66592364094e24a087e7cbdb3e057e
+SHA1: 5e7274b13e68dfeb5c8e3956a2b8746b55cdb606
+SHA256: 99b800fea440dfe82a08ec6159dd7c6a41bf392f8499ba54c93bb4176933ba8c
+SHA512: c248fc6116970018eb2c368bf157cd539622d8543abbba678184ee9fcd6623c78350255fc53310459fb0f7876cfae85f6d5269487b8f76a6b109c2ed4f92795b
+Description: DAHDI telephony drivers and boot setup for Tlania
+ Pulls the DAHDI kernel drivers (built by DKMS for every kernel that has
+ headers), the DAHDI tools and the Asterisk DAHDI channel module, and sets
+ them up at boot: the modules are loaded, the spans of each Digium card are
+ assigned, the channels are configured once with dahdi_genconf and applied
+ with dahdi_cfg, all before Asterisk starts. It succeeds on a machine with no
+ DAHDI hardware. A minimal /etc/asterisk/chan_dahdi.conf is written only when
+ none exists.
+Homepage: https://github.com/tlaniapbx/tlania-distro
 
 Package: tlania-dahdi
 Priority: optional
@@ -785,6 +879,35 @@ Description: Tlania authentication and shared roster for the Prosody XMPP server
  host when none exists and ships the root helper that rewrites the
  shared roster when web users change.
 Homepage: https://github.com/tlaniapbx/tlania-prosody-auth
+
+Package: tlania-release
+Priority: optional
+Section: misc
+Installed-Size: 38
+Maintainer: Evert Daniel Romero Garrido <tlaniapbx@gmail.com>
+Architecture: all
+Version: 0.1.0~alpha3+1
+Depends: tlania-archive-keyring, ucf
+Filename: pool/main/t/tlania-release/tlania-release_0.1.0~alpha3+1_all.deb
+Size: 6560
+MD5sum: 4b2174acc3c5d4e32b5e4a4dfb5d3cb0
+SHA1: affbfea9f33fc020c66cba527fabec648294ecf3
+SHA256: 2cbf63beb91cf7b9f3c37ecc041db167c70df6d4e18f86a2195dd0807526aed2
+SHA512: 65ecafc3dc3e5a47367a5c434dc514a12effb44bf7209d7d02f4cd001a1f42de080a6ecbbb4df0fa3b6b3201cc3d4afb387b0b7785575a9395ef322186b3c4d5
+Description: Tlania release file and package repository configuration
+ Release identity of Tlania, a PBX distribution based on Issabel:
+ /etc/tlania-release, the APT source of the Tlania repository (signed
+ metadata, testing channel enabled for the alpha), the APT pin that
+ prefers Tlania packages, the dpkg vendor file, the console and login
+ banners, and the update policy of a Tlania system (unattended security
+ updates only, no automatic reboot, Asterisk never restarted by
+ needrestart, no changelog downloads by apt-listchanges).
+ .
+ Tlania is distributed with Debian 13 packages; Tlania is not Debian and
+ is not endorsed by the Debian project. The operating system identity
+ files are left untouched.
+Homepage: https://github.com/tlaniapbx/tlania-distro
+Multi-Arch: foreign
 
 Package: tlania-release
 Priority: optional
